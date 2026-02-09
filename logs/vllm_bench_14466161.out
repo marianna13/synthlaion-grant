@@ -1,0 +1,23 @@
+==============================================
+vLLM Throughput Benchmark
+==============================================
+Nodes: 1
+GPUs/node: 4
+Total GPUs: 4
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+TP: 4, PP: 
+Batch sizes: 1 4 16 64 128
+Max generate length: 512
+Job ID: 14466161
+==============================================
+usage: vllm_benchmark.py [-h] [--model MODEL]
+                         [--tensor-parallel-size TENSOR_PARALLEL_SIZE]
+                         [--pipeline-parallel-size PIPELINE_PARALLEL_SIZE]
+                         [--batch-sizes BATCH_SIZES [BATCH_SIZES ...]]
+                         [--max-generate-length MAX_GENERATE_LENGTH]
+                         [--prompt-length {short,medium,long}]
+                         [--gpu-memory-utilization GPU_MEMORY_UTILIZATION]
+                         [--num-warmup NUM_WARMUP] [--output-dir OUTPUT_DIR]
+                         [--run-label RUN_LABEL] [--dtype DTYPE]
+                         [--trust-remote-code]
+vllm_benchmark.py: error: argument --pipeline-parallel-size: invalid int value: ''

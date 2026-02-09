@@ -1,0 +1,63 @@
+{
+  "log_file": "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/logs/gsm8k_rl_qwen3_1.7b_14465108.out",
+  "run_name": "gsm8k_qwen3_8_1.7b__2nodes_20260207_191531",
+  "model_name": "Qwen/Qwen3-1.7B",
+  "wall_time_s": 619.535,
+  "num_nodes": 2,
+  "gpus_per_node": 4,
+  "world_size": 4,
+  "num_engines": 4,
+  "total_steps": 29,
+  "completed_steps": 2,
+  "cancelled": true,
+  "oom_errors": 0,
+  "init_weight_sync_time_s": 8.75,
+  "throughput": {
+    "avg_step_time_s": 183.79,
+    "batch_size": 256,
+    "n_samples_per_prompt": 8,
+    "samples_per_step": 2048,
+    "samples_per_s": 11.14315251101801,
+    "avg_response_length": 890.59619140625,
+    "generation_tokens_per_s": 9924.04918657163,
+    "training_tokens_per_s": 23214.216622120402,
+    "per_gpu": {
+      "samples_per_s": 2.7857881277545027,
+      "generation_tokens_per_s": 2481.0122966429076,
+      "training_tokens_per_s": 5803.554155530101
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "total_time_s": 240.31,
+      "generation_time_s": 107.51,
+      "policy_train_time_s": 79.88,
+      "fwd_logprobs_time_s": 43.22,
+      "sync_weights_time_s": 7.55,
+      "reward_pass_at_k": 0.05859375,
+      "reward_raw": 0.00830078125,
+      "final_reward": 0.00830078125,
+      "response_length": 866.814453125,
+      "final_loss": null,
+      "policy_loss": null,
+      "policy_kl": null
+    },
+    {
+      "step": 2,
+      "total_time_s": 127.27,
+      "generation_time_s": 0.11,
+      "policy_train_time_s": 77.26,
+      "fwd_logprobs_time_s": 38.26,
+      "sync_weights_time_s": 7.04,
+      "reward_pass_at_k": 0.05859375,
+      "reward_raw": 0.01025390625,
+      "final_reward": 0.01025390625,
+      "response_length": 914.3779296875,
+      "final_loss": -7.312334942888299e-06,
+      "policy_loss": -0.0009359788726897023,
+      "policy_kl": 0.0
+    }
+  ],
+  "vllm_throughput": {}
+}

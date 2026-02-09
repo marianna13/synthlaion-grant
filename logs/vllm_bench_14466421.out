@@ -1,0 +1,137 @@
+==============================================
+vLLM Throughput Benchmark
+==============================================
+Nodes: 1
+GPUs/node: 4
+Total GPUs: 4
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+TP: 2, PP: 1, DP: 2
+Batch sizes: 512
+Max generate length: 32000
+Job ID: 14466421
+==============================================
+
+Starting Ray cluster across 1 nodes...
+Head node: jrc0352 (10.14.3.34)
+2026-02-08 13:15:50,520 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-08 13:15:50,520 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-08 13:15:50,520 - INFO - NumExpr defaulting to 16 threads.
+Ray cluster ready at 10.14.3.34:6379
+2026-02-08 13:15:52,863	INFO usage_lib.py:478 -- Usage stats collection is enabled. To disable this, add `--disable-usage-stats` to the command that starts the cluster, or run the following command: `ray disable-usage-stats` before starting the cluster. See https://docs.ray.io/en/master/cluster/usage-stats.html for more details.
+2026-02-08 13:15:52,863	INFO scripts.py:914 -- [37mLocal node IP[39m: [1m10.14.3.34[22m
+2026-02-08 13:15:58,946	SUCC scripts.py:950 -- [32m--------------------[39m
+2026-02-08 13:15:58,947	SUCC scripts.py:951 -- [32mRay runtime started.[39m
+2026-02-08 13:15:58,947	SUCC scripts.py:952 -- [32m--------------------[39m
+2026-02-08 13:15:58,947	INFO scripts.py:954 -- [36mNext steps[39m
+2026-02-08 13:15:58,947	INFO scripts.py:957 -- To add another node to this Ray cluster, run
+2026-02-08 13:15:58,947	INFO scripts.py:960 -- [1m  ray start --address='10.14.3.34:6379'[22m
+2026-02-08 13:15:58,947	INFO scripts.py:969 -- To connect to this Ray cluster:
+2026-02-08 13:15:58,947	INFO scripts.py:971 -- [35mimport[39m[26m ray
+2026-02-08 13:15:58,947	INFO scripts.py:972 -- ray[35m.[39m[26minit(_node_ip_address[35m=[39m[26m[33m'10.14.3.34'[39m[26m)
+2026-02-08 13:15:58,947	INFO scripts.py:984 -- To submit a Ray job using the Ray Jobs CLI:
+2026-02-08 13:15:58,947	INFO scripts.py:985 -- [1m  RAY_API_SERVER_ADDRESS='http://127.0.0.1:8265' ray job submit --working-dir . -- python my_script.py[22m
+2026-02-08 13:15:58,947	INFO scripts.py:994 -- See https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html 
+2026-02-08 13:15:58,947	INFO scripts.py:998 -- for more information on submitting Ray jobs to the Ray cluster.
+2026-02-08 13:15:58,947	INFO scripts.py:1003 -- To terminate the Ray runtime, run
+2026-02-08 13:15:58,947	INFO scripts.py:1004 -- [1m  ray stop[22m
+2026-02-08 13:15:58,947	INFO scripts.py:1007 -- To view the status of the cluster, use
+2026-02-08 13:15:58,947	INFO scripts.py:1008 --   [1mray status[22m[26m
+2026-02-08 13:15:58,947	INFO scripts.py:1012 -- To monitor and debug Ray, view the dashboard at 
+2026-02-08 13:15:58,947	INFO scripts.py:1013 --   [1m127.0.0.1:8265[22m[26m
+2026-02-08 13:15:58,947	INFO scripts.py:1020 -- [4mIf connection to the dashboard fails, check your firewall settings and network configuration.[24m
+2026-02-08 13:15:58,947	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-08 13:15:58,947	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-08 13:15:58,947	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-08 13:16:42,386	INFO worker.py:1691 -- Using address 10.14.3.34:6379 set in the environment variable RAY_ADDRESS
+2026-02-08 13:16:42,434	INFO worker.py:1832 -- Connecting to existing Ray cluster at address: 10.14.3.34:6379...
+2026-02-08 13:16:42,452	INFO worker.py:2003 -- Connected to Ray cluster. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[36m(InferenceActor pid=305330)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+============================================================
+vLLM Throughput Benchmark
+============================================================
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+Nodes: 1, GPUs/node: 4, Total GPUs: 4
+TP: 2, PP: 1, DP: 2
+Batch sizes: [512]
+Max generate length: 32000
+Prompt length: long
+Job ID: 14466421
+============================================================
+
+Initializing vLLM engine...
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B] to model_path [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B]
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B] to model_path [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B]
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [utils.py:253] non-default args: {'trust_remote_code': True, 'tensor_parallel_size': 2, 'gpu_memory_utilization': 0.94, 'disable_log_stats': True, 'model': '/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B'}
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [model.py:631] Resolved architecture: Qwen3ForCausalLM
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [model.py:1745] Using max model len 40960
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {}
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:16:54 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[36m(InferenceActor pid=305330)[0m WARNING 02-08 13:16:54 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned
+[36m(InferenceActor pid=305330)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x14cff182a3c0>, ipc:///tmp/59526376-b50e-45fd-9613-50361c93e3f1
+[36m(InferenceActor pid=305330)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x14cff15d4b60>]
+[36m(InferenceActor pid=305330)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=2, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={}, placement_group=None, distributed_executor_backend='mp', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=2, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)
+[36m(InferenceActor pid=305330)[0m [1;36m(EngineCore_DP0 pid=308391)[0;0m INFO 02-08 13:17:03 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B', speculative_config=None, tokenizer='/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B] to model_path [/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B][32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [utils.py:253] non-default args: {'trust_remote_code': True, 'tensor_parallel_size': 2, 'gpu_memory_utilization': 0.94, 'disable_log_stats': True, 'model': '/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B'}
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [model.py:631] Resolved architecture: Qwen3ForCausalLM
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [model.py:1745] Using max model len 40960
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {}
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:16:54 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[36m(InferenceActor pid=305327)[0m WARNING 02-08 13:16:54 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned
+[36m(InferenceActor pid=305327)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x1511efa223c0>, ipc:///tmp/6d9a1ed7-17d8-44d0-ae2d-5e095fd152f2[36m(InferenceActor pid=305330)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[36m(InferenceActor pid=305330)[0m We recommend installing via `pip install torch-c-dlpack-ext`
+[36m(InferenceActor pid=305330)[0m   warnings.warn(
+[36m(InferenceActor pid=305327)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(InferenceActor pid=305330)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[36m(InferenceActor pid=305330)[0m We recommend installing via `pip install torch-c-dlpack-ext`
+[36m(InferenceActor pid=305330)[0m   warnings.warn(
+[36m(InferenceActor pid=305330)[0m [W208 13:17:31.232995023 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [localhost.localdomain]:55041 (errno: 97 - Address family not supported by protocol).
+[36m(InferenceActor pid=305330)[0m [W208 13:17:31.239615623 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [localhost.localdomain]:55041 (errno: 97 - Address family not supported by protocol).
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/17 [00:00<?, ?it/s]
+[36m(InferenceActor pid=305327)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.[32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305327)[0m We recommend installing via `pip install torch-c-dlpack-ext`[32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305327)[0m   warnings.warn([32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:   6% Completed | 1/17 [00:09<02:34,  9.64s/it]
+[36m(InferenceActor pid=305327)[0m [W208 13:17:32.516890901 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [localhost.localdomain]:38523 (errno: 97 - Address family not supported by protocol).[32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305327)[0m [1;36m(Worker_TP0 pid=311515)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/17 [00:00<?, ?it/s]
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:  12% Completed | 2/17 [00:19<02:25,  9.72s/it][32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:  18% Completed | 3/17 [00:28<02:12,  9.49s/it][32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:  24% Completed | 4/17 [00:38<02:07,  9.77s/it][32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:  29% Completed | 5/17 [00:48<01:57,  9.76s/it][32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m Loading safetensors checkpoint shards:  35% Completed | 6/17 [00:58<01:47,  9.77s/it][32m [repeated 2x across cluster][0m
+srun: Job step aborted: Waiting up to 6 seconds for job step to finish.
+
+[36m(InferenceActor pid=305327)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x1511ef9c4f50>]
+[36m(InferenceActor pid=305327)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=2, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={}, placement_group=None, distributed_executor_backend='mp', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=2, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:17:31 [parallel_state.py:1208] world_size=2 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:55041 backend=nccl
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:17:31 [parallel_state.py:1208] world_size=2 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:55041 backend=nccl
+[36m(InferenceActor pid=305327)[0m [1;36m(EngineCore_DP0 pid=308392)[0;0m INFO 02-08 13:17:03 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B', speculative_config=None, tokenizer='/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/p/data1/mmlaion/shared/models/Qwen/Qwen3-32B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:17:32 [pynccl.py:111] vLLM is using nccl==2.27.5
+[36m(InferenceActor pid=305330)[0m WARNING 02-08 13:17:32 [symm_mem.py:67] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+[36m(InferenceActor pid=305330)[0m WARNING 02-08 13:17:32 [symm_mem.py:67] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m [Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:17:32 [parallel_state.py:1394] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+[36m(InferenceActor pid=305330)[0m INFO 02-08 13:17:32 [parallel_state.py:1394] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m INFO 02-08 13:17:33 [gpu_model_runner.py:3259] Starting to load model /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B...
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m INFO 02-08 13:17:34 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP1 pid=311517)[0;0m INFO 02-08 13:17:34 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP0 pid=311514)[0;0m INFO 02-08 13:17:34 [cuda.py:427] Using FLASH_ATTN backend.
+[36m(InferenceActor pid=305330)[0m [1;36m(Worker_TP1 pid=311517)[0;0m INFO 02-08 13:17:34 [cuda.py:427] Using FLASH_ATTN backend.
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:17:32 [parallel_state.py:1208] world_size=2 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:38523 backend=nccl[32m [repeated 2x across cluster][0m
+[36m(InferenceActor pid=305327)[0m [Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1[32m [repeated 12x across cluster][0m
+[36m(InferenceActor pid=305327)[0m INFO 02-08 13:17:32 [pynccl.py:111] vLLM is using nccl==2.27.5
+[36m(InferenceActor pid=305327)[0m WARNING 02-08 13:17:32 [symm_mem.py:67] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.[32m [repeated 2x across cluster][0msrun: error: jrc0352: task 0: Exited with exit code 1
+[2026-02-08 13:19:41,203 E 305014 308239] rpc_client.h:203: Failed to connect to GCS within 60 seconds. GCS may have been killed. It's either GCS is terminated by `ray stop` or is killed unexpectedly. If it is killed unexpectedly, see the log file gcs_server.out. https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure. The program will terminate.

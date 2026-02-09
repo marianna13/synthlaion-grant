@@ -1,0 +1,149 @@
+/var/spool/parastation/jobs/14464924: line 20: 8 // 4 : syntax error: operand expected (error token is "/ 4 ")
+/var/spool/parastation/jobs/14464924: line 26: NUM_NODES * NUM_GPUS_PER_NODE / TENSOR_PARALLEL_SIZE  * 3 // 4 : syntax error: operand expected (error token is "/ 4 ")
+WARNING: Proxy not reachable at 10.14.0.53:1080
+Loaded secrets from /p/project1/laionize/marianna/dc_agent/dc-agent/train/hpc/dotenv/secret.env
+Using new Daytona API key
+==============================================
+Starting RL Training - Code Contests (BenSkyRL)
+==============================================
+Model: 
+Dataset: 
+Nodes: 8
+SKYRL_HOME: /p/project1/laionize/marianna/dc_agent/SkyRL
+Run name: gsm8k_qwen3_8_1.7b__8nodes_20260207_172527
+Concurrent trials: 512
+==============================================
+IP Head: 10.14.1.205:6379
+Starting HEAD at jrc0195
+2026-02-07 17:25:30,259 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:25:30,259 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:25:30,259 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:25:30,946	INFO usage_lib.py:478 -- Usage stats collection is enabled. To disable this, add `--disable-usage-stats` to the command that starts the cluster, or run the following command: `ray disable-usage-stats` before starting the cluster. See https://docs.ray.io/en/master/cluster/usage-stats.html for more details.
+2026-02-07 17:25:30,946	INFO scripts.py:914 -- [37mLocal node IP[39m: [1m10.14.1.205[22m
+2026-02-07 17:25:36,076	SUCC scripts.py:950 -- [32m--------------------[39m
+2026-02-07 17:25:36,076	SUCC scripts.py:951 -- [32mRay runtime started.[39m
+2026-02-07 17:25:36,076	SUCC scripts.py:952 -- [32m--------------------[39m
+2026-02-07 17:25:36,076	INFO scripts.py:954 -- [36mNext steps[39m
+2026-02-07 17:25:36,076	INFO scripts.py:957 -- To add another node to this Ray cluster, run
+2026-02-07 17:25:36,076	INFO scripts.py:960 -- [1m  ray start --address='10.14.1.205:6379'[22m
+2026-02-07 17:25:36,076	INFO scripts.py:969 -- To connect to this Ray cluster:
+2026-02-07 17:25:36,076	INFO scripts.py:971 -- [35mimport[39m[26m ray
+2026-02-07 17:25:36,076	INFO scripts.py:972 -- ray[35m.[39m[26minit(_node_ip_address[35m=[39m[26m[33m'10.14.1.205'[39m[26m)
+2026-02-07 17:25:36,076	INFO scripts.py:984 -- To submit a Ray job using the Ray Jobs CLI:
+2026-02-07 17:25:36,076	INFO scripts.py:985 -- [1m  RAY_API_SERVER_ADDRESS='http://127.0.0.1:8265' ray job submit --working-dir . -- python my_script.py[22m
+2026-02-07 17:25:36,076	INFO scripts.py:994 -- See https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html 
+2026-02-07 17:25:36,076	INFO scripts.py:998 -- for more information on submitting Ray jobs to the Ray cluster.
+2026-02-07 17:25:36,076	INFO scripts.py:1003 -- To terminate the Ray runtime, run
+2026-02-07 17:25:36,076	INFO scripts.py:1004 -- [1m  ray stop[22m
+2026-02-07 17:25:36,076	INFO scripts.py:1007 -- To view the status of the cluster, use
+2026-02-07 17:25:36,076	INFO scripts.py:1008 --   [1mray status[22m[26m
+2026-02-07 17:25:36,076	INFO scripts.py:1012 -- To monitor and debug Ray, view the dashboard at 
+2026-02-07 17:25:36,076	INFO scripts.py:1013 --   [1m127.0.0.1:8265[22m[26m
+2026-02-07 17:25:36,076	INFO scripts.py:1020 -- [4mIf connection to the dashboard fails, check your firewall settings and network configuration.[24m
+2026-02-07 17:25:36,076	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:25:36,076	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:25:36,076	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 1 at jrc0197
+2026-02-07 17:25:40,453 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:25:40,454 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:25:40,454 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:25:41,162	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.207[22m
+2026-02-07 17:25:41,682	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:25:41,682	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:25:41,682	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:25:41,682	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:25:41,682	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:25:41,682	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:25:41,682	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:25:41,682	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 2 at jrc0199
+2026-02-07 17:25:45,423 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:25:45,423 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:25:45,423 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:25:46,104	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.209[22m
+2026-02-07 17:25:46,565	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:25:46,565	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:25:46,565	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:25:46,565	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:25:46,565	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:25:46,566	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:25:46,566	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:25:46,566	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 3 at jrc0201
+2026-02-07 17:25:50,395 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:25:50,395 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:25:50,395 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:25:51,059	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.211[22m
+2026-02-07 17:25:51,514	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:25:51,514	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:25:51,514	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:25:51,514	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:25:51,514	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:25:51,514	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:25:51,514	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:25:51,514	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 4 at jrc0202
+Starting WORKER 5 at jrc0204
+2026-02-07 17:26:00,548 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:26:00,548 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:26:00,548 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:26:01,238	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.214[22m
+2026-02-07 17:26:01,705	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:26:01,706	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:26:01,706	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:26:01,706	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:26:01,706	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:26:01,706	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:26:01,706	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:26:01,706	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 6 at jrc0217
+2026-02-07 17:26:05,521 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:26:05,521 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:26:05,521 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:26:06,175	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.219[22m
+2026-02-07 17:26:06,623	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:26:06,623	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:26:06,623	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:26:06,623	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:26:06,623	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:26:06,623	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:26:06,623	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:26:06,623	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 17:26:07,011 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:26:07,011 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:26:07,011 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 7 at jrc0218
+2026-02-07 17:26:10,604 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:26:10,604 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:26:10,604 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:26:11,297	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.220[22m
+2026-02-07 17:26:11,767	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:26:11,767	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:26:11,767	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:26:11,767	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:26:11,767	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:26:11,767	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:26:11,767	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:26:11,767	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 17:26:10,272	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.212[22m
+2026-02-07 17:26:12,127	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:26:12,127	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:26:12,127	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:26:12,127	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:26:12,127	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:26:12,127	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:26:12,127	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:26:12,127	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+RAY ADDRESS: 10.14.1.205:6379
+Error executing job with overrides: ["data.train_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/train.parquet']", "data.val_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/validation.parquet']", 'trainer.fully_async.max_staleness_steps=4', 'trainer.fully_async.num_parallel_generation_workers=1280', 'trainer.algorithm.advantage_estimator=grpo', 'trainer.algorithm.use_tis=true', 'trainer.algorithm.tis_imp_ratio_cap=2.0', 'trainer.algorithm.use_kl_loss=true', 'trainer.placement.colocate_all=false', 'trainer.strategy=fsdp2', 'trainer.policy.model.path=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', 'trainer.placement.policy_num_nodes=', 'trainer.placement.ref_num_nodes=', 'trainer.placement.policy_num_gpus_per_node=4', 'trainer.placement.ref_num_gpus_per_node=4', 'generator.num_inference_engines=', 'generator.inference_engine_tensor_parallel_size=1', '+generator.engine_init_kwargs.custom_chat_template_chat_completion_path=/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2', 'trainer.epochs=1', 'trainer.eval_batch_size=1024', 'trainer.eval_before_train=false', 'trainer.eval_interval=20', 'trainer.update_epochs_per_batch=1', 'trainer.train_batch_size=256', 'trainer.policy_mini_batch_size=256', 'trainer.micro_forward_batch_size_per_gpu=4', 'trainer.micro_train_batch_size_per_gpu=4', 'trainer.ckpt_interval=5', 'trainer.max_prompt_length=2048', 'generator.sampling_params.max_generate_length=1024', 'trainer.policy.optimizer_config.lr=1.0e-6', 'trainer.policy.optimizer_config.weight_decay=0.01', 'generator.n_samples_per_prompt=8', 'generator.gpu_memory_utilization=0.8', 'generator.eval_n_samples_per_prompt=1', 'trainer.logger=wandb', 'trainer.run_name=gsm8k_qwen3_8_1.7b__8nodes_20260207_172527', 'trainer.resume_mode=latest', 'generator.backend=vllm', 'generator.run_engines_locally=true', 'generator.weight_sync_backend=nccl', 'generator.async_engine=true', 'generator.batched=false', 'generator.enable_http_endpoint=true']
+Traceback (most recent call last):
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 53, in main
+    validate_cfg(cfg)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/utils/utils.py", line 234, in validate_cfg
+    validate_batch_sizes(cfg)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/utils/utils.py", line 85, in validate_batch_sizes
+    policy_dp_size = policy_world_size // cfg.trainer.policy.sequence_parallel_size
+                     ~~~~~~~~~~~~~~~~~~^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for //: 'str' and 'int'
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

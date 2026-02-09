@@ -1,0 +1,42 @@
+==============================================
+vLLM Throughput Benchmark
+==============================================
+Nodes: 1
+GPUs/node: 4
+Total GPUs: 4
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+TP: 1, PP: 1, DP: 4
+Batch sizes: 512
+Max generate length: 32000
+Job ID: 14466394
+==============================================
+============================================================
+vLLM Throughput Benchmark
+============================================================
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+Nodes: 1, GPUs/node: 4, Total GPUs: 4
+TP: 1, DP: 4
+Batch sizes: [512]
+Max generate length: 32000
+Prompt length: long
+Job ID: 14466394
+============================================================
+
+Initializing vLLM engine...
+Traceback (most recent call last):
+  File "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/vllm_benchmark.py", line 374, in <module>
+    main()
+  File "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/vllm_benchmark.py", line 254, in main
+    ray.init(address="auto")
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/client_mode_hook.py", line 104, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py", line 1829, in init
+    bootstrap_address = services.canonicalize_bootstrap_address(address, _temp_dir)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/services.py", line 526, in canonicalize_bootstrap_address
+    addr = get_ray_address_from_environment(addr, temp_dir)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/services.py", line 413, in get_ray_address_from_environment
+    raise ConnectionError(
+ConnectionError: Could not find any running Ray instance. Please specify the one to connect to by setting `--address` flag or `RAY_ADDRESS` environment variable.

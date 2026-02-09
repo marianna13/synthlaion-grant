@@ -1,0 +1,704 @@
+WARNING: Proxy not reachable at 10.14.0.53:1080
+Loaded secrets from /p/project1/laionize/marianna/dc_agent/dc-agent/train/hpc/dotenv/secret.env
+Using new Daytona API key
+==============================================
+Starting RL Training - Code Contests (BenSkyRL)
+==============================================
+Model: 
+Dataset: 
+Nodes: 16
+SKYRL_HOME: /p/project1/laionize/marianna/dc_agent/SkyRL
+Run name: gsm8k_qwen3_8_1.7b__16nodes_20260207_170319
+Concurrent trials: 512
+==============================================
+IP Head: 10.14.1.205:6379
+Starting HEAD at jrc0195
+2026-02-07 17:03:22,167 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:22,167 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:22,167 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:22,834	INFO usage_lib.py:478 -- Usage stats collection is enabled. To disable this, add `--disable-usage-stats` to the command that starts the cluster, or run the following command: `ray disable-usage-stats` before starting the cluster. See https://docs.ray.io/en/master/cluster/usage-stats.html for more details.
+2026-02-07 17:03:22,834	INFO scripts.py:914 -- [37mLocal node IP[39m: [1m10.14.1.205[22m
+2026-02-07 17:03:27,869	SUCC scripts.py:950 -- [32m--------------------[39m
+2026-02-07 17:03:27,869	SUCC scripts.py:951 -- [32mRay runtime started.[39m
+2026-02-07 17:03:27,869	SUCC scripts.py:952 -- [32m--------------------[39m
+2026-02-07 17:03:27,869	INFO scripts.py:954 -- [36mNext steps[39m
+2026-02-07 17:03:27,869	INFO scripts.py:957 -- To add another node to this Ray cluster, run
+2026-02-07 17:03:27,869	INFO scripts.py:960 -- [1m  ray start --address='10.14.1.205:6379'[22m
+2026-02-07 17:03:27,869	INFO scripts.py:969 -- To connect to this Ray cluster:
+2026-02-07 17:03:27,869	INFO scripts.py:971 -- [35mimport[39m[26m ray
+2026-02-07 17:03:27,869	INFO scripts.py:972 -- ray[35m.[39m[26minit(_node_ip_address[35m=[39m[26m[33m'10.14.1.205'[39m[26m)
+2026-02-07 17:03:27,869	INFO scripts.py:984 -- To submit a Ray job using the Ray Jobs CLI:
+2026-02-07 17:03:27,869	INFO scripts.py:985 -- [1m  RAY_API_SERVER_ADDRESS='http://127.0.0.1:8265' ray job submit --working-dir . -- python my_script.py[22m
+2026-02-07 17:03:27,869	INFO scripts.py:994 -- See https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html 
+2026-02-07 17:03:27,869	INFO scripts.py:998 -- for more information on submitting Ray jobs to the Ray cluster.
+2026-02-07 17:03:27,869	INFO scripts.py:1003 -- To terminate the Ray runtime, run
+2026-02-07 17:03:27,869	INFO scripts.py:1004 -- [1m  ray stop[22m
+2026-02-07 17:03:27,869	INFO scripts.py:1007 -- To view the status of the cluster, use
+2026-02-07 17:03:27,869	INFO scripts.py:1008 --   [1mray status[22m[26m
+2026-02-07 17:03:27,869	INFO scripts.py:1012 -- To monitor and debug Ray, view the dashboard at 
+2026-02-07 17:03:27,869	INFO scripts.py:1013 --   [1m127.0.0.1:8265[22m[26m
+2026-02-07 17:03:27,869	INFO scripts.py:1020 -- [4mIf connection to the dashboard fails, check your firewall settings and network configuration.[24m
+2026-02-07 17:03:27,869	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:27,870	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:27,870	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 1 at jrc0197
+2026-02-07 17:03:32,440 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:32,440 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:32,440 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:33,118	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.207[22m
+2026-02-07 17:03:33,576	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:33,576	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:33,576	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:33,576	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:33,576	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:33,576	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:33,576	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:33,576	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 2 at jrc0199
+2026-02-07 17:03:37,318 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:37,318 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:37,318 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:37,982	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.209[22m
+2026-02-07 17:03:38,450	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:38,451	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:38,451	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:38,451	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:38,451	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:38,451	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:38,451	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:38,451	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 3 at jrc0201
+2026-02-07 17:03:42,340 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:42,340 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:42,340 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:42,996	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.211[22m
+2026-02-07 17:03:43,454	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:43,454	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:43,454	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:43,454	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:43,454	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:43,454	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:43,454	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:43,454	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 4 at jrc0204
+2026-02-07 17:03:47,483 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:47,484 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:47,484 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:48,148	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.214[22m
+2026-02-07 17:03:48,598	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:48,599	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:48,599	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:48,599	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:48,599	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:48,599	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:48,599	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:48,599	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 5 at jrc0217
+2026-02-07 17:03:52,499 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:52,499 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:52,499 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:53,169	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.219[22m
+2026-02-07 17:03:53,623	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:53,623	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:53,623	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:53,623	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:53,623	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:53,623	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:53,623	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:53,623	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 6 at jrc0218
+2026-02-07 17:03:57,512 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:03:57,512 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:03:57,512 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:03:58,158	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.220[22m
+2026-02-07 17:03:58,610	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:03:58,610	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:03:58,610	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:03:58,610	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:03:58,610	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:03:58,610	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:03:58,610	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:03:58,610	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 7 at jrc0220
+2026-02-07 17:04:02,468 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:02,468 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:02,468 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:03,107	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.222[22m
+2026-02-07 17:04:03,560	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:03,560	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:03,561	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:03,561	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:03,561	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:03,561	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:03,561	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:03,561	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 8 at jrc0222
+2026-02-07 17:04:08,218 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:08,218 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:08,218 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:09,152	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.224[22m
+2026-02-07 17:04:09,660	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:09,660	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:09,660	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:09,660	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:09,660	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:09,660	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:09,660	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:09,660	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 9 at jrc0248
+2026-02-07 17:04:14,002 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:14,002 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:14,002 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 10 at jrc0258
+2026-02-07 17:04:15,037	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.242[22m
+2026-02-07 17:04:15,545	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:15,545	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:15,545	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:15,545	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:15,545	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:15,545	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:15,545	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:15,545	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 17:04:17,835 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:17,835 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:17,835 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:18,575	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.2.12[22m
+2026-02-07 17:04:19,057	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:19,057	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:19,057	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:19,057	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:19,057	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:19,057	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:19,057	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:19,057	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 11 at jrc0260
+2026-02-07 17:04:22,688 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:22,688 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:22,688 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:23,354	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.2.14[22m
+2026-02-07 17:04:23,809	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:23,809	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:23,809	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:23,809	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:23,809	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:23,809	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:23,810	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:23,810	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 12 at jrc0268
+2026-02-07 17:04:28,972 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:28,973 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:28,973 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 13 at jrc0281
+2026-02-07 17:04:30,021	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.2.22[22m
+2026-02-07 17:04:30,548	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:30,549	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:30,549	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:30,549	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:30,549	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:30,549	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:30,549	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:30,549	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 17:04:32,759 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:32,759 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:32,759 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:33,441	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.2.27[22m
+2026-02-07 17:04:33,907	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:33,907	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:33,907	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:33,907	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:33,907	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:33,907	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:33,907	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:33,907	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 14 at jrc0396
+2026-02-07 17:04:38,088 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:38,088 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:38,088 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:38,887	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.70[22m
+2026-02-07 17:04:39,372	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:39,372	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:39,372	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:39,372	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:39,372	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:39,372	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:39,372	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:39,372	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 15 at jrc0411
+2026-02-07 17:04:43,621 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 17:04:43,621 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 17:04:43,621 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 17:04:44,627	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.77[22m
+2026-02-07 17:04:45,148	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 17:04:45,148	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 17:04:45,148	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 17:04:45,148	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 17:04:45,148	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 17:04:45,148	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 17:04:45,148	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 17:04:45,148	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+RAY ADDRESS: 10.14.1.205:6379
+2026-02-07 17:05:07.422 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:557 - `VLLM_USE_V1` is not specified, setting `VLLM_USE_V1` to 1. To override, set `VLLM_USE_V1` explicitly
+2026-02-07 17:05:07.470 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:585 - Exporting wandb api key to ray runtime env
+2026-02-07 17:05:07,653	INFO worker.py:1832 -- Connecting to existing Ray cluster at address: 10.14.1.205:6379...
+2026-02-07 17:05:07,670	INFO worker.py:2003 -- Connected to Ray cluster. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+2026-02-07 17:05:13.354 | INFO     | skyrl_train.utils.ppo_utils:sync_registries:544 - Synced registries to ray actor
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:21.267 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:55 - Total dataset size: 7473
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):   0%|          | 0/7473 [00:00<?, ? examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  13%|█▎        | 935/7473 [00:01<00:08, 807.98 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  25%|██▌       | 1869/7473 [00:01<00:03, 1537.51 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  38%|███▊      | 2803/7473 [00:01<00:02, 2135.44 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  50%|█████     | 3737/7473 [00:01<00:01, 2711.74 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  63%|██████▎   | 4671/7473 [00:01<00:00, 3403.40 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  75%|███████▌  | 5605/7473 [00:02<00:00, 3707.49 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  88%|████████▊ | 6539/7473 [00:02<00:00, 3871.96 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 7473/7473 [00:02<00:00, 4077.70 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 7473/7473 [00:02<00:00, 2721.00 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:24.189 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:67 - Filtered dataset size: 7473
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:24.239 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:55 - Total dataset size: 1319
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):   0%|          | 0/1319 [00:00<?, ? examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  13%|█▎        | 165/1319 [00:00<00:06, 184.09 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  25%|██▌       | 330/1319 [00:01<00:02, 369.57 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  38%|███▊      | 495/1319 [00:01<00:01, 516.37 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  50%|█████     | 660/1319 [00:01<00:01, 628.09 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  75%|███████▌  | 990/1319 [00:01<00:00, 963.85 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  88%|████████▊ | 1155/1319 [00:01<00:00, 1017.08 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 1319/1319 [00:01<00:00, 1018.58 examples/s]
+[36m(skyrl_entrypoint pid=531339)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 1319/1319 [00:01<00:00, 660.81 examples/s] 
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:26.389 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:67 - Filtered dataset size: 1319
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:26.402 | INFO     | skyrl_train.entrypoints.main_base:_setup_trainer:257 - data:
+[36m(skyrl_entrypoint pid=531339)[0m   train_data:
+[36m(skyrl_entrypoint pid=531339)[0m   - /p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/train.parquet
+[36m(skyrl_entrypoint pid=531339)[0m   val_data:
+[36m(skyrl_entrypoint pid=531339)[0m   - /p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/validation.parquet
+[36m(skyrl_entrypoint pid=531339)[0m trainer:
+[36m(skyrl_entrypoint pid=531339)[0m   placement:
+[36m(skyrl_entrypoint pid=531339)[0m     colocate_all: false
+[36m(skyrl_entrypoint pid=531339)[0m     colocate_policy_ref: true
+[36m(skyrl_entrypoint pid=531339)[0m     policy_num_nodes: 16
+[36m(skyrl_entrypoint pid=531339)[0m     policy_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=531339)[0m     critic_num_nodes: 1
+[36m(skyrl_entrypoint pid=531339)[0m     critic_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=531339)[0m     ref_num_nodes: 16
+[36m(skyrl_entrypoint pid=531339)[0m     ref_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=531339)[0m   sequence_parallel_backend: ulysses
+[36m(skyrl_entrypoint pid=531339)[0m   strategy: fsdp2
+[36m(skyrl_entrypoint pid=531339)[0m   policy:
+[36m(skyrl_entrypoint pid=531339)[0m     model:
+[36m(skyrl_entrypoint pid=531339)[0m       path: /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/
+[36m(skyrl_entrypoint pid=531339)[0m       lora:
+[36m(skyrl_entrypoint pid=531339)[0m         rank: 0
+[36m(skyrl_entrypoint pid=531339)[0m         alpha: 16
+[36m(skyrl_entrypoint pid=531339)[0m         dropout: 0
+[36m(skyrl_entrypoint pid=531339)[0m         lora_sync_path: /tmp/skyrl_lora_sync
+[36m(skyrl_entrypoint pid=531339)[0m         target_modules: all-linear
+[36m(skyrl_entrypoint pid=531339)[0m         exclude_modules: null
+[36m(skyrl_entrypoint pid=531339)[0m         init_method: kaiming
+[36m(skyrl_entrypoint pid=531339)[0m     optimizer_config:
+[36m(skyrl_entrypoint pid=531339)[0m       lr: 1.0e-06
+[36m(skyrl_entrypoint pid=531339)[0m       adam_betas:
+[36m(skyrl_entrypoint pid=531339)[0m       - 0.9
+[36m(skyrl_entrypoint pid=531339)[0m       - 0.999
+[36m(skyrl_entrypoint pid=531339)[0m       weight_decay: 0.01
+[36m(skyrl_entrypoint pid=531339)[0m       max_grad_norm: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m       offload_after_step: true
+[36m(skyrl_entrypoint pid=531339)[0m       num_warmup_steps: 0
+[36m(skyrl_entrypoint pid=531339)[0m       scheduler: constant_with_warmup
+[36m(skyrl_entrypoint pid=531339)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=531339)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=531339)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=531339)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=531339)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m     use_torch_compile: false
+[36m(skyrl_entrypoint pid=531339)[0m     record_memory: false
+[36m(skyrl_entrypoint pid=531339)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m     megatron_config:
+[36m(skyrl_entrypoint pid=531339)[0m       tensor_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       pipeline_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       context_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       expert_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       expert_tensor_parallel_size: null
+[36m(skyrl_entrypoint pid=531339)[0m       ddp_config:
+[36m(skyrl_entrypoint pid=531339)[0m         grad_reduce_in_fp32: true
+[36m(skyrl_entrypoint pid=531339)[0m         overlap_grad_reduce: false
+[36m(skyrl_entrypoint pid=531339)[0m         overlap_param_gather: false
+[36m(skyrl_entrypoint pid=531339)[0m         average_in_collective: true
+[36m(skyrl_entrypoint pid=531339)[0m       model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m       torch_profiler_config:
+[36m(skyrl_entrypoint pid=531339)[0m         enable: false
+[36m(skyrl_entrypoint pid=531339)[0m         ranks: []
+[36m(skyrl_entrypoint pid=531339)[0m         save_path: null
+[36m(skyrl_entrypoint pid=531339)[0m       lora_config:
+[36m(skyrl_entrypoint pid=531339)[0m         lora_type: lora
+[36m(skyrl_entrypoint pid=531339)[0m       optimizer_config_kwargs:
+[36m(skyrl_entrypoint pid=531339)[0m         overlap_cpu_optimizer_d2h_h2d: false
+[36m(skyrl_entrypoint pid=531339)[0m         use_precision_aware_optimizer: false
+[36m(skyrl_entrypoint pid=531339)[0m         optimizer_cpu_offload: false
+[36m(skyrl_entrypoint pid=531339)[0m         optimizer_offload_fraction: 0.0
+[36m(skyrl_entrypoint pid=531339)[0m       transformer_config_kwargs:
+[36m(skyrl_entrypoint pid=531339)[0m         recompute_granularity: full
+[36m(skyrl_entrypoint pid=531339)[0m         recompute_modules:
+[36m(skyrl_entrypoint pid=531339)[0m         - core_attn
+[36m(skyrl_entrypoint pid=531339)[0m         recompute_method: uniform
+[36m(skyrl_entrypoint pid=531339)[0m         recompute_num_layers: 1
+[36m(skyrl_entrypoint pid=531339)[0m       empty_cuda_cache: true
+[36m(skyrl_entrypoint pid=531339)[0m   ref:
+[36m(skyrl_entrypoint pid=531339)[0m     model:
+[36m(skyrl_entrypoint pid=531339)[0m       path: ${trainer.policy.model.path}
+[36m(skyrl_entrypoint pid=531339)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=531339)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=531339)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=531339)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=531339)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m     megatron_config:
+[36m(skyrl_entrypoint pid=531339)[0m       tensor_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       pipeline_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       context_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       expert_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       expert_tensor_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m       model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m       transformer_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m   critic:
+[36m(skyrl_entrypoint pid=531339)[0m     model:
+[36m(skyrl_entrypoint pid=531339)[0m       path: null
+[36m(skyrl_entrypoint pid=531339)[0m       lora:
+[36m(skyrl_entrypoint pid=531339)[0m         rank: 0
+[36m(skyrl_entrypoint pid=531339)[0m         alpha: 16
+[36m(skyrl_entrypoint pid=531339)[0m         dropout: 0
+[36m(skyrl_entrypoint pid=531339)[0m         target_modules: all-linear
+[36m(skyrl_entrypoint pid=531339)[0m         exclude_modules: null
+[36m(skyrl_entrypoint pid=531339)[0m         init_method: kaiming
+[36m(skyrl_entrypoint pid=531339)[0m     optimizer_config:
+[36m(skyrl_entrypoint pid=531339)[0m       lr: 5.0e-06
+[36m(skyrl_entrypoint pid=531339)[0m       adam_betas:
+[36m(skyrl_entrypoint pid=531339)[0m       - 0.9
+[36m(skyrl_entrypoint pid=531339)[0m       - 0.999
+[36m(skyrl_entrypoint pid=531339)[0m       weight_decay: 0.01
+[36m(skyrl_entrypoint pid=531339)[0m       max_grad_norm: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m       offload_after_step: true
+[36m(skyrl_entrypoint pid=531339)[0m       num_warmup_steps: 0
+[36m(skyrl_entrypoint pid=531339)[0m       scheduler: constant_with_warmup
+[36m(skyrl_entrypoint pid=531339)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=531339)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=531339)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=531339)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=531339)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m   algorithm:
+[36m(skyrl_entrypoint pid=531339)[0m     advantage_estimator: grpo
+[36m(skyrl_entrypoint pid=531339)[0m     kl_ctrl:
+[36m(skyrl_entrypoint pid=531339)[0m       type: fixed
+[36m(skyrl_entrypoint pid=531339)[0m       kl_target: 0.1
+[36m(skyrl_entrypoint pid=531339)[0m       horizon: 10000
+[36m(skyrl_entrypoint pid=531339)[0m     kl_estimator_type: k3
+[36m(skyrl_entrypoint pid=531339)[0m     use_kl_estimator_k3: false
+[36m(skyrl_entrypoint pid=531339)[0m     use_abs_kl: false
+[36m(skyrl_entrypoint pid=531339)[0m     use_kl_in_reward: false
+[36m(skyrl_entrypoint pid=531339)[0m     use_kl_loss: true
+[36m(skyrl_entrypoint pid=531339)[0m     kl_loss_coef: 0.001
+[36m(skyrl_entrypoint pid=531339)[0m     use_entropy_loss: false
+[36m(skyrl_entrypoint pid=531339)[0m     entropy_loss_coef: 0.01
+[36m(skyrl_entrypoint pid=531339)[0m     advantage_batch_normalize: false
+[36m(skyrl_entrypoint pid=531339)[0m     value_head_prefix: value_head
+[36m(skyrl_entrypoint pid=531339)[0m     policy_loss_type: regular
+[36m(skyrl_entrypoint pid=531339)[0m     loss_reduction: token_mean
+[36m(skyrl_entrypoint pid=531339)[0m     grpo_norm_by_std: true
+[36m(skyrl_entrypoint pid=531339)[0m     zero_variance_filter: false
+[36m(skyrl_entrypoint pid=531339)[0m     lambd: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     gamma: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     eps_clip_low: 0.2
+[36m(skyrl_entrypoint pid=531339)[0m     eps_clip_high: 0.2
+[36m(skyrl_entrypoint pid=531339)[0m     clip_ratio_c: 3.0
+[36m(skyrl_entrypoint pid=531339)[0m     tis_imp_ratio_cap: 2.0
+[36m(skyrl_entrypoint pid=531339)[0m     use_tis: true
+[36m(skyrl_entrypoint pid=531339)[0m     sapo:
+[36m(skyrl_entrypoint pid=531339)[0m       tau_pos: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m       tau_neg: 1.05
+[36m(skyrl_entrypoint pid=531339)[0m     value_clip: 0.2
+[36m(skyrl_entrypoint pid=531339)[0m     dynamic_sampling:
+[36m(skyrl_entrypoint pid=531339)[0m       type: null
+[36m(skyrl_entrypoint pid=531339)[0m       max_sample_batches: 30
+[36m(skyrl_entrypoint pid=531339)[0m       min_replace_ratio: 0.3
+[36m(skyrl_entrypoint pid=531339)[0m     clip_cov:
+[36m(skyrl_entrypoint pid=531339)[0m       clip_ratio: 0.0002
+[36m(skyrl_entrypoint pid=531339)[0m       clip_cov_lb: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m       clip_cov_ub: 5.0
+[36m(skyrl_entrypoint pid=531339)[0m     kl_cov:
+[36m(skyrl_entrypoint pid=531339)[0m       kl_cov_frac: 0.2
+[36m(skyrl_entrypoint pid=531339)[0m       ppo_kl_coef: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     cispo:
+[36m(skyrl_entrypoint pid=531339)[0m       cispo_eps_clip_low: 0
+[36m(skyrl_entrypoint pid=531339)[0m       cispo_eps_clip_high: 5
+[36m(skyrl_entrypoint pid=531339)[0m     max_seq_len: 3072
+[36m(skyrl_entrypoint pid=531339)[0m   fully_async:
+[36m(skyrl_entrypoint pid=531339)[0m     max_staleness_steps: 4
+[36m(skyrl_entrypoint pid=531339)[0m     num_parallel_generation_workers: 1280
+[36m(skyrl_entrypoint pid=531339)[0m   gradient_checkpointing: true
+[36m(skyrl_entrypoint pid=531339)[0m   gradient_checkpointing_use_reentrant: false
+[36m(skyrl_entrypoint pid=531339)[0m   seed: 42
+[36m(skyrl_entrypoint pid=531339)[0m   resume_mode: latest
+[36m(skyrl_entrypoint pid=531339)[0m   resume_path: null
+[36m(skyrl_entrypoint pid=531339)[0m   ckpt_path: ${oc.env:HOME}/ckpts/
+[36m(skyrl_entrypoint pid=531339)[0m   max_ckpts_to_keep: -1
+[36m(skyrl_entrypoint pid=531339)[0m   ckpt_interval: 5
+[36m(skyrl_entrypoint pid=531339)[0m   hf_save_interval: -1
+[36m(skyrl_entrypoint pid=531339)[0m   export_path: ${oc.env:HOME}/exports/
+[36m(skyrl_entrypoint pid=531339)[0m   bf16: true
+[36m(skyrl_entrypoint pid=531339)[0m   epochs: 1
+[36m(skyrl_entrypoint pid=531339)[0m   update_epochs_per_batch: 1
+[36m(skyrl_entrypoint pid=531339)[0m   train_batch_size: 256
+[36m(skyrl_entrypoint pid=531339)[0m   policy_mini_batch_size: 256
+[36m(skyrl_entrypoint pid=531339)[0m   critic_mini_batch_size: 256
+[36m(skyrl_entrypoint pid=531339)[0m   micro_train_batch_size_per_gpu: 4
+[36m(skyrl_entrypoint pid=531339)[0m   micro_forward_batch_size_per_gpu: 4
+[36m(skyrl_entrypoint pid=531339)[0m   update_ref_every_epoch: false
+[36m(skyrl_entrypoint pid=531339)[0m   use_sample_packing: true
+[36m(skyrl_entrypoint pid=531339)[0m   eval_batch_size: 1024
+[36m(skyrl_entrypoint pid=531339)[0m   eval_before_train: false
+[36m(skyrl_entrypoint pid=531339)[0m   eval_interval: 20
+[36m(skyrl_entrypoint pid=531339)[0m   max_prompt_length: 2048
+[36m(skyrl_entrypoint pid=531339)[0m   flash_attn: true
+[36m(skyrl_entrypoint pid=531339)[0m   disable_fast_tokenizer: false
+[36m(skyrl_entrypoint pid=531339)[0m   target_modules: null
+[36m(skyrl_entrypoint pid=531339)[0m   exclude_modules: null
+[36m(skyrl_entrypoint pid=531339)[0m   project_name: skyrl
+[36m(skyrl_entrypoint pid=531339)[0m   run_name: gsm8k_qwen3_8_1.7b__16nodes_20260207_170319
+[36m(skyrl_entrypoint pid=531339)[0m   logger: wandb
+[36m(skyrl_entrypoint pid=531339)[0m   dump_data_batch: false
+[36m(skyrl_entrypoint pid=531339)[0m   dump_eval_results: true
+[36m(skyrl_entrypoint pid=531339)[0m   rope_scaling: null
+[36m(skyrl_entrypoint pid=531339)[0m   rope_theta: null
+[36m(skyrl_entrypoint pid=531339)[0m generator:
+[36m(skyrl_entrypoint pid=531339)[0m   model_name: ${trainer.policy.model.path}
+[36m(skyrl_entrypoint pid=531339)[0m   model_dtype: bfloat16
+[36m(skyrl_entrypoint pid=531339)[0m   run_engines_locally: true
+[36m(skyrl_entrypoint pid=531339)[0m   num_inference_engines: 8
+[36m(skyrl_entrypoint pid=531339)[0m   backend: vllm
+[36m(skyrl_entrypoint pid=531339)[0m   weight_sync_backend: nccl
+[36m(skyrl_entrypoint pid=531339)[0m   weight_transfer_threshold_cuda_ipc_GB: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m   inference_engine_tensor_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m   inference_engine_pipeline_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m   inference_engine_expert_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m   inference_engine_data_parallel_size: 1
+[36m(skyrl_entrypoint pid=531339)[0m   n_samples_per_prompt: 8
+[36m(skyrl_entrypoint pid=531339)[0m   async_engine: true
+[36m(skyrl_entrypoint pid=531339)[0m   batched: false
+[36m(skyrl_entrypoint pid=531339)[0m   max_input_length: ${trainer.max_prompt_length}
+[36m(skyrl_entrypoint pid=531339)[0m   vllm_v1_disable_multiproc: true
+[36m(skyrl_entrypoint pid=531339)[0m   enable_prefix_caching: true
+[36m(skyrl_entrypoint pid=531339)[0m   enable_chunked_prefill: true
+[36m(skyrl_entrypoint pid=531339)[0m   max_num_batched_tokens: 8192
+[36m(skyrl_entrypoint pid=531339)[0m   enforce_eager: true
+[36m(skyrl_entrypoint pid=531339)[0m   fully_sharded_loras: false
+[36m(skyrl_entrypoint pid=531339)[0m   gpu_memory_utilization: 0.8
+[36m(skyrl_entrypoint pid=531339)[0m   max_num_seqs: 1024
+[36m(skyrl_entrypoint pid=531339)[0m   remote_inference_engine_urls:
+[36m(skyrl_entrypoint pid=531339)[0m   - 127.0.0.1:8001
+[36m(skyrl_entrypoint pid=531339)[0m   enable_http_endpoint: true
+[36m(skyrl_entrypoint pid=531339)[0m   http_endpoint_host: 127.0.0.1
+[36m(skyrl_entrypoint pid=531339)[0m   http_endpoint_port: 8000
+[36m(skyrl_entrypoint pid=531339)[0m   max_turns: 1
+[36m(skyrl_entrypoint pid=531339)[0m   chat_template:
+[36m(skyrl_entrypoint pid=531339)[0m     source: name
+[36m(skyrl_entrypoint pid=531339)[0m     name_or_path: null
+[36m(skyrl_entrypoint pid=531339)[0m   chat_template_kwargs: {}
+[36m(skyrl_entrypoint pid=531339)[0m   engine_init_kwargs:
+[36m(skyrl_entrypoint pid=531339)[0m     custom_chat_template_chat_completion_path: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2
+[36m(skyrl_entrypoint pid=531339)[0m   override_existing_update_group: disable
+[36m(skyrl_entrypoint pid=531339)[0m   sampling_params:
+[36m(skyrl_entrypoint pid=531339)[0m     max_generate_length: 1024
+[36m(skyrl_entrypoint pid=531339)[0m     repetition_penalty: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     temperature: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     top_p: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     min_p: 0.0
+[36m(skyrl_entrypoint pid=531339)[0m     top_k: -1
+[36m(skyrl_entrypoint pid=531339)[0m     logprobs: 0
+[36m(skyrl_entrypoint pid=531339)[0m     stop: null
+[36m(skyrl_entrypoint pid=531339)[0m   use_conversation_multi_turn: true
+[36m(skyrl_entrypoint pid=531339)[0m   append_eos_token_after_stop_str_in_multi_turn: true
+[36m(skyrl_entrypoint pid=531339)[0m   eval_sampling_params:
+[36m(skyrl_entrypoint pid=531339)[0m     max_generate_length: ${generator.sampling_params.max_generate_length}
+[36m(skyrl_entrypoint pid=531339)[0m     repetition_penalty: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     temperature: 0.0
+[36m(skyrl_entrypoint pid=531339)[0m     top_p: 1.0
+[36m(skyrl_entrypoint pid=531339)[0m     min_p: 0.0
+[36m(skyrl_entrypoint pid=531339)[0m     top_k: -1
+[36m(skyrl_entrypoint pid=531339)[0m     logprobs: 0
+[36m(skyrl_entrypoint pid=531339)[0m     stop: null
+[36m(skyrl_entrypoint pid=531339)[0m   eval_n_samples_per_prompt: 1
+[36m(skyrl_entrypoint pid=531339)[0m   zero_reward_on_non_stop: false
+[36m(skyrl_entrypoint pid=531339)[0m   apply_overlong_filtering: false
+[36m(skyrl_entrypoint pid=531339)[0m   rope_scaling: ${trainer.rope_scaling}
+[36m(skyrl_entrypoint pid=531339)[0m   rope_theta: ${trainer.rope_theta}
+[36m(skyrl_entrypoint pid=531339)[0m   step_wise_trajectories: false
+[36m(skyrl_entrypoint pid=531339)[0m environment:
+[36m(skyrl_entrypoint pid=531339)[0m   env_class: gsm8k
+[36m(skyrl_entrypoint pid=531339)[0m   skyrl_gym:
+[36m(skyrl_entrypoint pid=531339)[0m     max_env_workers: 32
+[36m(skyrl_entrypoint pid=531339)[0m     text2sql:
+[36m(skyrl_entrypoint pid=531339)[0m       db_path: /home/ray/default/sql_data
+[36m(skyrl_entrypoint pid=531339)[0m     llm_as_a_judge:
+[36m(skyrl_entrypoint pid=531339)[0m       model: gpt-4o-mini
+[36m(skyrl_entrypoint pid=531339)[0m       base_url: null
+[36m(skyrl_entrypoint pid=531339)[0m     search:
+[36m(skyrl_entrypoint pid=531339)[0m       log_requests: false
+[36m(skyrl_entrypoint pid=531339)[0m       search_url: http://127.0.0.1:8000/retrieve
+[36m(skyrl_entrypoint pid=531339)[0m       topk: 3
+[36m(skyrl_entrypoint pid=531339)[0m       timeout: 30
+[36m(skyrl_entrypoint pid=531339)[0m 
+[36m(skyrl_entrypoint pid=531339)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+[36m(skyrl_entrypoint pid=531339)[0m   warnings.warn(
+[36m(skyrl_entrypoint pid=531339)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+[36m(skyrl_entrypoint pid=531339)[0m   warnings.warn(
+[36m(skyrl_entrypoint pid=531339)[0m wandb: Tracking run with wandb version 0.21.3
+[36m(skyrl_entrypoint pid=531339)[0m wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+[36m(skyrl_entrypoint pid=531339)[0m wandb: Run data is saved locally in /p/scratch/synthlaion/dc-agent-shared/users/nezhurina1/experiments/wandb/wandb/offline-run-20260207_170528-fg2uptey
+[36m(skyrl_entrypoint pid=531339)[0m [2026-02-07 17:05:50] INFO inference_engine_client_http_endpoint.py:346: Starting server on 127.0.0.1:8000
+[36m(skyrl_entrypoint pid=531339)[0m [2026-02-07 17:05:50] INFO inference_engine_client_http_endpoint.py:238: Starting inference HTTP endpoint...
+[36m(skyrl_entrypoint pid=531339)[0m [2026-02-07 17:05:51] INFO inference_engine_client_http_endpoint.py:225: Server ready after 2 attempts (2 seconds)
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.121 | INFO     | skyrl_train.inference_engines.inference_engine_client:_spin_up_http_endpoint:631 - InferenceEngineClient HTTP endpoint started on 127.0.0.1:8000
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.121 | INFO     | skyrl_train.inference_engines.inference_engine_client:__init__:59 - InferenceEngineClient initialized with 8 engines.
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.140 | INFO     | skyrl_train.utils.trainer_utils:build_dataloader:693 - Total steps: 29
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.140 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:316 - Length of train_dataloader: 7473
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.140 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:317 - Number of steps per epoch: 29
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.140 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:318 - Total training steps: 29
+[36m(skyrl_entrypoint pid=531339)[0m 2026-02-07 17:05:51.140 | INFO     | skyrl_train.utils.trainer_utils:build_dataloader:695 - Validation set size: 2
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(skyrl_entrypoint pid=531339)[0m ⚙️  Running in WANDB offline mode
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/] to model_path [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/]
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [model.py:631] Resolved architecture: Qwen3ForCausalLM
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [model.py:1745] Using max model len 40960
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {'env_vars': {'NCCL_CUMEM_ENABLE': '***', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '***', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': '***', 'VLLM_DISABLE_COMPILE_CACHE': '***', 'VLLM_ENABLE_V1_MULTIPROCESSING': '***', 'VLLM_USE_V1': '***', 'WANDB_API_KEY': '***'}}
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:03 [vllm.py:500] Cudagraph is disabled under eager mode
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m WARNING 02-07 17:06:03 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m WARNING 02-07 17:06:03 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x1462dc0bb000>, ipc:///tmp/f675b458-c874-43c5-a291-fb118a017b33
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x1462d3e75d00>]
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=1, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={'env_vars': {'NCCL_CUMEM_ENABLE': '0', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '1', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': 'true', 'VLLM_DISABLE_COMPILE_CACHE': '1', 'VLLM_ENABLE_V1_MULTIPROCESSING': '0', 'VLLM_USE_V1': '1', 'WANDB_API_KEY': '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'}}, placement_group=<ray.util.placement_group.PlacementGroup object at 0x1462dedf7b00>, distributed_executor_backend='uni', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=1, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)
+[36m(AsyncVLLMInferenceEngine pid=1476971, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477449)[0;0m INFO 02-07 17:06:12 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', speculative_config=None, tokenizer='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=43, served_model_name=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': None, 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 0, 'local_cache_dir': None}
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/] to model_path [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/][32m [repeated 7x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [model.py:631] Resolved architecture: Qwen3ForCausalLM[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [model.py:1745] Using max model len 40960[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {'env_vars': {'NCCL_CUMEM_ENABLE': '***', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '***', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': '***', 'VLLM_DISABLE_COMPILE_CACHE': '***', 'VLLM_ENABLE_V1_MULTIPROCESSING': '***', 'VLLM_USE_V1': '***', 'WANDB_API_KEY': '***'}}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.[32m [repeated 7x across cluster][0m[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m   warnings.warn(
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [W207 17:06:24.197252190 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0201i.jureca]:47565 (errno: 97 - Address family not supported by protocol).
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[36m(AsyncVLLMInferenceEngine pid=1369580, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370048)[0;0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.[32m [repeated 6x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369580, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370048)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`[32m [repeated 6x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369580, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370048)[0;0m   warnings.warn([32m [repeated 6x across cluster][0m
+
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:06 [vllm.py:500] Cudagraph is disabled under eager mode[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m WARNING 02-07 17:06:06 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m WARNING 02-07 17:06:06 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x152509c97000>, ipc:///tmp/4f39bc39-1df1-4d39-8ced-d0bddde5051a[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x152509af1910>][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=1, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={'env_vars': {'NCCL_CUMEM_ENABLE': '0', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '1', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': 'true', 'VLLM_DISABLE_COMPILE_CACHE': '1', 'VLLM_ENABLE_V1_MULTIPROCESSING': '0', 'VLLM_USE_V1': '1', 'WANDB_API_KEY': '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'}}, placement_group=<ray.util.placement_group.PlacementGroup object at 0x15250ac4c650>, distributed_executor_backend='uni', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=1, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:23 [worker_base.py:283] Injected <class 'skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['init_weight_update_communicator', 'load_weights', 'teardown_weight_receiver', 'test_rpc']
+[36m(AsyncVLLMInferenceEngine pid=1369579, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370045)[0;0m INFO 02-07 17:06:16 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', speculative_config=None, tokenizer='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=48, served_model_name=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': None, 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 0, 'local_cache_dir': None}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:24 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.14.1.211:47565 backend=nccl
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:24 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:24 [gpu_model_runner.py:3259] Starting to load model /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/...
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:25 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m INFO 02-07 17:06:25 [cuda.py:427] Using FLASH_ATTN backend.
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:28 [worker_base.py:283] Injected <class 'skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['init_weight_update_communicator', 'load_weights', 'teardown_weight_receiver', 'test_rpc'][32m [repeated 7x across cluster][0m[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [W207 17:06:29.151826624 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0220i.jureca]:40053 (errno: 97 - Address family not supported by protocol).[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:11<00:00,  5.51s/it]
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:11<00:00,  5.51s/it]
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m   warnings.warn(
+[36m(AsyncVLLMInferenceEngine pid=1476972, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477451)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1476973, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477448)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1476971, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477449)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1369580, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370048)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1369579, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370045)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m 2026-02-07 17:06:39.991 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:_create_engine:371 - Initializing OpenAIServingChat with custom_chat_template read from: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:11<00:00,  5.65s/it][32m [repeated 14x across cluster][0m
+
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:29 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.14.1.222:40053 backend=nccl[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0[32m [repeated 37x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369580, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370048)[0;0m INFO 02-07 17:06:27 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0[32m [repeated 6x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:29 [gpu_model_runner.py:3259] Starting to load model /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/...[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:36 [default_loader.py:314] Loading weights took 11.16 seconds
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:30 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:30 [cuda.py:427] Using FLASH_ATTN backend.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0[32m [repeated 5x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369285, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370047)[0;0m INFO 02-07 17:06:Error executing job with overrides: ["data.train_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/train.parquet']", "data.val_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/validation.parquet']", 'trainer.fully_async.max_staleness_steps=4', 'trainer.fully_async.num_parallel_generation_workers=1280', 'trainer.algorithm.advantage_estimator=grpo', 'trainer.algorithm.use_tis=true', 'trainer.algorithm.tis_imp_ratio_cap=2.0', 'trainer.algorithm.use_kl_loss=true', 'trainer.placement.colocate_all=false', 'trainer.strategy=fsdp2', 'trainer.policy.model.path=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', 'trainer.placement.policy_num_nodes=16', 'trainer.placement.ref_num_nodes=16', 'trainer.placement.policy_num_gpus_per_node=4', 'trainer.placement.ref_num_gpus_per_node=4', 'generator.num_inference_engines=8', 'generator.inference_engine_tensor_parallel_size=1', '+generator.engine_init_kwargs.custom_chat_template_chat_comple29 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:37 [gpu_model_runner.py:3338] Model loading took 3.2152 GiB memory and 11.600477 seconds
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:38 [gpu_worker.py:359] Available KV cache memory: 22.79 GiB
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:39 [kv_cache_utils.py:1229] GPU KV cache size: 213,328 tokens
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:39 [kv_cache_utils.py:1234] Maximum concurrency for 40,960 tokens per request: 5.21x
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:39 [tion_path=/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2', 'trainer.epochs=1', 'trainer.eval_batch_size=1024', 'trainer.eval_before_train=false', 'trainer.eval_interval=20', 'trainer.update_epochs_per_batch=1', 'trainer.train_batch_size=256', 'trainer.policy_mini_batch_size=256', 'trainer.micro_forward_batch_size_per_gpu=4', 'trainer.micro_train_batch_size_per_gpu=4', 'trainer.ckpt_interval=5', 'trainer.max_prompt_length=2048', 'generator.sampling_params.max_generate_length=1024', 'trainer.policy.optimizer_config.lr=1.0e-6', 'trainer.policy.optimizer_config.weight_decay=0.01', 'generator.n_samples_per_prompt=8', 'generator.gpu_memory_utilization=0.8', 'generator.eval_n_samples_per_prompt=1', 'trainer.logger=wandb', 'trainer.run_name=gsm8k_qwen3_8_1.7b__16nodes_20260207_170319', 'trainer.resume_mode=latest', 'generator.backend=vllm', 'generator.run_engines_locally=true', 'generator.weight_sync_backend=nccl', 'generator.async_engine=true', 'generator.bcore.py:250] init engine (profile, create kv cache, warmup model) took 1.64 seconds
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m WARNING 02-07 17:06:39 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m [1;36m(EngineCore_DP0 pid=1477450)[0;0m INFO 02-07 17:06:39 [vllm.py:500] Cudagraph is disabled under eager mode
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m WARNING 02-07 17:06:39 [model.py:1568] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:39 [serving_chat.py:131] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}atched=false', 'generator.enable_http_endpoint=true']
+
+[36m(AsyncVLLMInferenceEngine pid=1476689, ip=10.14.1.211)[0m INFO 02-07 17:06:39 [serving_completion.py:73] Using default completion sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:38 [default_loader.py:314] Loading weights took 11.44 seconds[32m [repeated 7x across cluster][0m
+Traceback (most recent call last):
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 56, in main
+    ray.get(skyrl_entrypoint.remote(cfg))
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/auto_init_hook.py", line 22, in auto_init_wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/client_mode_hook.py", line 104, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py", line 2961, in get
+    values, debugger_breakpoint = worker.get_objects(
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py", line 1026, in get_objects
+    raise value.as_instanceof_cause()
+ray.exceptions.RayTaskError(RuntimeError): [36mray::skyrl_entrypoint()[39m (pid=531339, ip=10.14.1.205)
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^
+                                  ^^^^^^^^^^^^^^^^^^^
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python/ray/includes/common.pxi", line 99, in ray._raylet.check_status
+ray.exceptions.GetTimeoutError: Get timed out: some object(s) not ready.
+
+During handling of the above exception, another exception occurred:
+
+[36mray::skyrl_entrypoint()[39m (pid=531339, ip=10.14.1.205)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 47, in skyrl_entrypoint
+    exp.run()
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 38, in run
+    trainer = self._setup_trainer()
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/entrypoints/main_base.py", line 294, in _setup_trainer
+    trainer.build_models(PolicyWorker, CriticWorker, RefWorker)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/trainer.py", line 462, in build_models
+    get_ray_pg_ready_with_timeout(pg, timeout=SKYRL_RAY_PG_TIMEOUT_IN_S)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/utils/utils.py", line 675, in get_ray_pg_ready_with_timeout
+    raise RuntimeError(
+RuntimeError: Failed to create placement group with 16 bundles (requiring 64.0 GPUs, 64.0 CPUs total) in 180 seconds. This might indicate insufficient GPU resources.
+Error: Get timed out: some object(s) not ready.
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m 2026-02-07 17:06:41.818 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:_create_engine:371 - Initializing OpenAIServingChat with custom_chat_template read from: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:39 [gpu_model_runner.py:3338] Model loading took 3.2152 GiB memory and 12.063846 seconds[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:40 [gpu_worker.py:359] Available KV cache memory: 22.79 GiB[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:40 [kv_cache_utils.py:1229] GPU KV cache size: 213,328 tokens[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:40 [kv_cache_utils.py:1234] Maximum concurrency for 40,960 tokens per request: 5.21x[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:40 [core.py:250] init engine (profile, create kv cache, warmup model) took 1.61 seconds[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m WARNING 02-07 17:06:41 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m [1;36m(EngineCore_DP0 pid=1370046)[0;0m INFO 02-07 17:06:41 [vllm.py:500] Cudagraph is disabled under eager mode[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m WARNING 02-07 17:06:41 [model.py:1568] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:41 [serving_chat.py:131] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=1369578, ip=10.14.1.222)[0m INFO 02-07 17:06:41 [serving_completion.py:73] Using default completion sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}[32m [repeated 7x across cluster][0m

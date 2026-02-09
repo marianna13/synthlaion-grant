@@ -1,0 +1,1123 @@
+WARNING: Proxy not reachable at 10.14.0.53:1080
+Loaded secrets from /p/project1/laionize/marianna/dc_agent/dc-agent/train/hpc/dotenv/secret.env
+Using new Daytona API key
+==============================================
+Starting RL Training - Code Contests (BenSkyRL)
+==============================================
+Model: 
+Dataset: 
+Nodes: 2
+SKYRL_HOME: /p/project1/laionize/marianna/dc_agent/SkyRL
+Run name: gsm8k_qwen3_8_1.7b__2nodes_20260207_155858
+Concurrent trials: 512
+==============================================
+IP Head: 10.14.3.64:6379
+Starting HEAD at jrc0390
+Starting WORKER 1 at jrc0391
+Starting WORKER 2 at jrc0396
+2026-02-07 15:59:19,151 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:19,151 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:19,151 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:19,151 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 15:59:19,151 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:19,151 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 15:59:20,933 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:20,933 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:20,933 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 3 at jrc0409
+2026-02-07 15:59:26,082 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:26,082 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:26,082 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 4 at jrc0413
+2026-02-07 15:59:27,081	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.75[22m
+2026-02-07 15:59:28,685	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:28,686	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:28,686	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:28,686	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:28,686	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:28,686	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:28,686	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:28,686	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:23,519	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.65[22m
+2026-02-07 15:59:28,737	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:28,737	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:28,737	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:28,737	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:28,738	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:28,738	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:28,738	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:28,738	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:23,519	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.70[22m
+2026-02-07 15:59:28,742	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:28,742	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:28,742	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:28,742	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:28,742	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:28,742	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:28,742	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:28,742	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:23,520	INFO usage_lib.py:478 -- Usage stats collection is enabled. To disable this, add `--disable-usage-stats` to the command that starts the cluster, or run the following command: `ray disable-usage-stats` before starting the cluster. See https://docs.ray.io/en/master/cluster/usage-stats.html for more details.
+2026-02-07 15:59:23,520	INFO scripts.py:914 -- [37mLocal node IP[39m: [1m10.14.3.64[22m
+2026-02-07 15:59:30,223	SUCC scripts.py:950 -- [32m--------------------[39m
+2026-02-07 15:59:30,223	SUCC scripts.py:951 -- [32mRay runtime started.[39m
+2026-02-07 15:59:30,223	SUCC scripts.py:952 -- [32m--------------------[39m
+2026-02-07 15:59:30,223	INFO scripts.py:954 -- [36mNext steps[39m
+2026-02-07 15:59:30,223	INFO scripts.py:957 -- To add another node to this Ray cluster, run
+2026-02-07 15:59:30,223	INFO scripts.py:960 -- [1m  ray start --address='10.14.3.64:6379'[22m
+2026-02-07 15:59:30,223	INFO scripts.py:969 -- To connect to this Ray cluster:
+2026-02-07 15:59:30,224	INFO scr2026-02-07 15:59:31,046 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:31,046 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:31,046 - INFO - NumExpr defaulting to 16 threads.
+ipts.py:971 -- [35mimport[39m[26m ray
+2026-02-07 15:59:30,224	INFO scripts.py:972 -- ray[35m.[39m[26minit(_node_ip_address[35m=[39m[26m[33m'10.14.3.64'[39m[26m)
+2026-02-07 15:59:30,224	INFO scripts.py:984 -- To submit a Ray job using the Ray Jobs CLI:
+2026-02-07 15:59:30,224	INFO scripts.py:985 -- [1m  RAY_API_SERVER_ADDRESS='http://127.0.0.1:8265' ray job submit --working-dir . -- python my_script.py[22m
+2026-02-07 15:59:30,224	INFO scripts.py:994 -- See https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html 
+2026-02-07 15:59:30,224	INFO scripts.py:998 -- for more information on submitting Ray jobs to the Ray cluster.
+2026-02-07 15:59:30,224	INFO scripts.py:1003 -- To terminate the Ray runtime, run
+2026-02-07 15:59:30,224	INFO scripts.py:1004 -- [1m  ray stop[22m
+2026-02-07 15:59:30,224	INFO scripts.py:1007 -- To view the status of the cluster, use
+2026-02-07 15:59:30,224	INFO scripts.py:1008 --   [1mray status[22m[26m
+2026-02-07 15:59:30,224	INFO scripts.py:1012 -- To monitor and debug Ray, view the dashboard at 
+2026-02-07 15:59:30,224	INFO scripts.py:1013 --   [1m127.0.0.1:8265[22m[26m
+2026-02-07 15:59:30,224	INFO scripts.py:1020 -- [4mIf connection to the dashboard fails, check your firewall settings and network configuration.[24m
+2026-02-07 15:59:30,224	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:30,224	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:30,224	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 5 at jrc0419
+2026-02-07 15:59:32,068	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.79[22m
+2026-02-07 15:59:32,582	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:32,582	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:32,582	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:32,582	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:32,582	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:32,583	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:32,583	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:32,583	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:35,916 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:35,916 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:35,916 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 6 at jrc0437
+2026-02-07 15:59:36,938	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.85[22m
+2026-02-07 15:59:37,470	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:37,470	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:37,470	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:37,470	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:37,470	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:37,470	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:37,470	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:37,470	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:41,199 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:41,200 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:41,200 - INFO - NumExpr defaulting to 16 threads.
+Starting WORKER 7 at jrc0441
+2026-02-07 15:59:42,211	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.95[22m
+2026-02-07 15:59:42,731	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:42,731	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:42,731	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:42,731	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:42,731	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:42,731	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:42,731	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:42,731	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 15:59:46,340 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 15:59:46,340 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 15:59:46,340 - INFO - NumExpr defaulting to 16 threads.
+RAY ADDRESS: 10.14.3.64:6379
+2026-02-07 15:59:47,337	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.3.99[22m
+2026-02-07 15:59:47,845	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 15:59:47,845	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 15:59:47,845	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 15:59:47,845	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 15:59:47,845	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 15:59:47,846	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 15:59:47,846	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 15:59:47,846	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-02-07 16:00:58.942 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:557 - `VLLM_USE_V1` is not specified, setting `VLLM_USE_V1` to 1. To override, set `VLLM_USE_V1` explicitly
+2026-02-07 16:00:58.990 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:585 - Exporting wandb api key to ray runtime env
+2026-02-07 16:00:59,194	INFO worker.py:1832 -- Connecting to existing Ray cluster at address: 10.14.3.64:6379...
+2026-02-07 16:00:59,213	INFO worker.py:2003 -- Connected to Ray cluster. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+2026-02-07 16:01:05.328 | INFO     | skyrl_train.utils.ppo_utils:sync_registries:544 - Synced registries to ray actor
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:01:14.031 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:55 - Total dataset size: 7473
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):   0%|          | 0/7473 [00:00<?, ? examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  13%|█▎        | 935/7473 [00:01<00:08, 743.98 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  25%|██▌       | 1869/7473 [00:01<00:03, 1443.85 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  38%|███▊      | 2803/7473 [00:01<00:02, 2032.21 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  50%|█████     | 3737/7473 [00:01<00:01, 2660.27 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  63%|██████▎   | 4671/7473 [00:02<00:00, 3335.28 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  75%|███████▌  | 5605/7473 [00:02<00:00, 3639.74 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  88%|████████▊ | 6539/7473 [00:02<00:00, 3873.04 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 7473/7473 [00:02<00:00, 4086.89 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 7473/7473 [00:02<00:00, 2639.89 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:01:17.037 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:67 - Filtered dataset size: 7473
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:01:17.104 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:55 - Total dataset size: 1319
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):   0%|          | 0/1319 [00:00<?, ? examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  13%|█▎        | 165/1319 [00:00<00:06, 178.63 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  25%|██▌       | 330/1319 [00:01<00:02, 337.71 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  38%|███▊      | 495/1319 [00:01<00:01, 504.61 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  50%|█████     | 660/1319 [00:01<00:00, 665.50 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  75%|███████▌  | 990/1319 [00:01<00:00, 899.38 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8):  88%|████████▊ | 1155/1319 [00:01<00:00, 962.93 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 1319/1319 [00:01<00:00, 1041.00 examples/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Filtering prompts longer than 2048 tokens (num_proc=8): 100%|██████████| 1319/1319 [00:02<00:00, 647.10 examples/s] 
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:01:19.295 | INFO     | skyrl_train.dataset.dataset:_read_files_and_tokenize:67 - Filtered dataset size: 1319
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:01:19.308 | INFO     | skyrl_train.entrypoints.main_base:_setup_trainer:257 - data:
+[36m(skyrl_entrypoint pid=2821349)[0m   train_data:
+[36m(skyrl_entrypoint pid=2821349)[0m   - /p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/train.parquet
+[36m(skyrl_entrypoint pid=2821349)[0m   val_data:
+[36m(skyrl_entrypoint pid=2821349)[0m   - /p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/validation.parquet
+[36m(skyrl_entrypoint pid=2821349)[0m trainer:
+[36m(skyrl_entrypoint pid=2821349)[0m   placement:
+[36m(skyrl_entrypoint pid=2821349)[0m     colocate_all: false
+[36m(skyrl_entrypoint pid=2821349)[0m     colocate_policy_ref: true
+[36m(skyrl_entrypoint pid=2821349)[0m     policy_num_nodes: 2
+[36m(skyrl_entrypoint pid=2821349)[0m     policy_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=2821349)[0m     critic_num_nodes: 1
+[36m(skyrl_entrypoint pid=2821349)[0m     critic_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=2821349)[0m     ref_num_nodes: 2
+[36m(skyrl_entrypoint pid=2821349)[0m     ref_num_gpus_per_node: 4
+[36m(skyrl_entrypoint pid=2821349)[0m   sequence_parallel_backend: ulysses
+[36m(skyrl_entrypoint pid=2821349)[0m   strategy: fsdp2
+[36m(skyrl_entrypoint pid=2821349)[0m   policy:
+[36m(skyrl_entrypoint pid=2821349)[0m     model:
+[36m(skyrl_entrypoint pid=2821349)[0m       path: /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/
+[36m(skyrl_entrypoint pid=2821349)[0m       lora:
+[36m(skyrl_entrypoint pid=2821349)[0m         rank: 0
+[36m(skyrl_entrypoint pid=2821349)[0m         alpha: 16
+[36m(skyrl_entrypoint pid=2821349)[0m         dropout: 0
+[36m(skyrl_entrypoint pid=2821349)[0m         lora_sync_path: /tmp/skyrl_lora_sync
+[36m(skyrl_entrypoint pid=2821349)[0m         target_modules: all-linear
+[36m(skyrl_entrypoint pid=2821349)[0m         exclude_modules: null
+[36m(skyrl_entrypoint pid=2821349)[0m         init_method: kaiming
+[36m(skyrl_entrypoint pid=2821349)[0m     optimizer_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       lr: 1.0e-06
+[36m(skyrl_entrypoint pid=2821349)[0m       adam_betas:
+[36m(skyrl_entrypoint pid=2821349)[0m       - 0.9
+[36m(skyrl_entrypoint pid=2821349)[0m       - 0.999
+[36m(skyrl_entrypoint pid=2821349)[0m       weight_decay: 0.01
+[36m(skyrl_entrypoint pid=2821349)[0m       max_grad_norm: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m       offload_after_step: true
+[36m(skyrl_entrypoint pid=2821349)[0m       num_warmup_steps: 0
+[36m(skyrl_entrypoint pid=2821349)[0m       scheduler: constant_with_warmup
+[36m(skyrl_entrypoint pid=2821349)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=2821349)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=2821349)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=2821349)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m     use_torch_compile: false
+[36m(skyrl_entrypoint pid=2821349)[0m     record_memory: false
+[36m(skyrl_entrypoint pid=2821349)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m     megatron_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       tensor_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       pipeline_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       context_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       expert_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       expert_tensor_parallel_size: null
+[36m(skyrl_entrypoint pid=2821349)[0m       ddp_config:
+[36m(skyrl_entrypoint pid=2821349)[0m         grad_reduce_in_fp32: true
+[36m(skyrl_entrypoint pid=2821349)[0m         overlap_grad_reduce: false
+[36m(skyrl_entrypoint pid=2821349)[0m         overlap_param_gather: false
+[36m(skyrl_entrypoint pid=2821349)[0m         average_in_collective: true
+[36m(skyrl_entrypoint pid=2821349)[0m       model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m       torch_profiler_config:
+[36m(skyrl_entrypoint pid=2821349)[0m         enable: false
+[36m(skyrl_entrypoint pid=2821349)[0m         ranks: []
+[36m(skyrl_entrypoint pid=2821349)[0m         save_path: null
+[36m(skyrl_entrypoint pid=2821349)[0m       lora_config:
+[36m(skyrl_entrypoint pid=2821349)[0m         lora_type: lora
+[36m(skyrl_entrypoint pid=2821349)[0m       optimizer_config_kwargs:
+[36m(skyrl_entrypoint pid=2821349)[0m         overlap_cpu_optimizer_d2h_h2d: false
+[36m(skyrl_entrypoint pid=2821349)[0m         use_precision_aware_optimizer: false
+[36m(skyrl_entrypoint pid=2821349)[0m         optimizer_cpu_offload: false
+[36m(skyrl_entrypoint pid=2821349)[0m         optimizer_offload_fraction: 0.0
+[36m(skyrl_entrypoint pid=2821349)[0m       transformer_config_kwargs:
+[36m(skyrl_entrypoint pid=2821349)[0m         recompute_granularity: full
+[36m(skyrl_entrypoint pid=2821349)[0m         recompute_modules:
+[36m(skyrl_entrypoint pid=2821349)[0m         - core_attn
+[36m(skyrl_entrypoint pid=2821349)[0m         recompute_method: uniform
+[36m(skyrl_entrypoint pid=2821349)[0m         recompute_num_layers: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       empty_cuda_cache: true
+[36m(skyrl_entrypoint pid=2821349)[0m   ref:
+[36m(skyrl_entrypoint pid=2821349)[0m     model:
+[36m(skyrl_entrypoint pid=2821349)[0m       path: ${trainer.policy.model.path}
+[36m(skyrl_entrypoint pid=2821349)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=2821349)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=2821349)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=2821349)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m     megatron_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       tensor_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       pipeline_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       context_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       expert_model_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       expert_tensor_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m       model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m       transformer_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m   critic:
+[36m(skyrl_entrypoint pid=2821349)[0m     model:
+[36m(skyrl_entrypoint pid=2821349)[0m       path: null
+[36m(skyrl_entrypoint pid=2821349)[0m       lora:
+[36m(skyrl_entrypoint pid=2821349)[0m         rank: 0
+[36m(skyrl_entrypoint pid=2821349)[0m         alpha: 16
+[36m(skyrl_entrypoint pid=2821349)[0m         dropout: 0
+[36m(skyrl_entrypoint pid=2821349)[0m         target_modules: all-linear
+[36m(skyrl_entrypoint pid=2821349)[0m         exclude_modules: null
+[36m(skyrl_entrypoint pid=2821349)[0m         init_method: kaiming
+[36m(skyrl_entrypoint pid=2821349)[0m     optimizer_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       lr: 5.0e-06
+[36m(skyrl_entrypoint pid=2821349)[0m       adam_betas:
+[36m(skyrl_entrypoint pid=2821349)[0m       - 0.9
+[36m(skyrl_entrypoint pid=2821349)[0m       - 0.999
+[36m(skyrl_entrypoint pid=2821349)[0m       weight_decay: 0.01
+[36m(skyrl_entrypoint pid=2821349)[0m       max_grad_norm: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m       offload_after_step: true
+[36m(skyrl_entrypoint pid=2821349)[0m       num_warmup_steps: 0
+[36m(skyrl_entrypoint pid=2821349)[0m       scheduler: constant_with_warmup
+[36m(skyrl_entrypoint pid=2821349)[0m     fsdp_config:
+[36m(skyrl_entrypoint pid=2821349)[0m       cpu_offload: false
+[36m(skyrl_entrypoint pid=2821349)[0m       reshard_after_forward: true
+[36m(skyrl_entrypoint pid=2821349)[0m       fsdp_size: -1
+[36m(skyrl_entrypoint pid=2821349)[0m     sequence_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m     model_config_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m   algorithm:
+[36m(skyrl_entrypoint pid=2821349)[0m     advantage_estimator: grpo
+[36m(skyrl_entrypoint pid=2821349)[0m     kl_ctrl:
+[36m(skyrl_entrypoint pid=2821349)[0m       type: fixed
+[36m(skyrl_entrypoint pid=2821349)[0m       kl_target: 0.1
+[36m(skyrl_entrypoint pid=2821349)[0m       horizon: 10000
+[36m(skyrl_entrypoint pid=2821349)[0m     kl_estimator_type: k3
+[36m(skyrl_entrypoint pid=2821349)[0m     use_kl_estimator_k3: false
+[36m(skyrl_entrypoint pid=2821349)[0m     use_abs_kl: false
+[36m(skyrl_entrypoint pid=2821349)[0m     use_kl_in_reward: false
+[36m(skyrl_entrypoint pid=2821349)[0m     use_kl_loss: true
+[36m(skyrl_entrypoint pid=2821349)[0m     kl_loss_coef: 0.001
+[36m(skyrl_entrypoint pid=2821349)[0m     use_entropy_loss: false
+[36m(skyrl_entrypoint pid=2821349)[0m     entropy_loss_coef: 0.01
+[36m(skyrl_entrypoint pid=2821349)[0m     advantage_batch_normalize: false
+[36m(skyrl_entrypoint pid=2821349)[0m     value_head_prefix: value_head
+[36m(skyrl_entrypoint pid=2821349)[0m     policy_loss_type: regular
+[36m(skyrl_entrypoint pid=2821349)[0m     loss_reduction: token_mean
+[36m(skyrl_entrypoint pid=2821349)[0m     grpo_norm_by_std: true
+[36m(skyrl_entrypoint pid=2821349)[0m     zero_variance_filter: false
+[36m(skyrl_entrypoint pid=2821349)[0m     lambd: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     gamma: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     eps_clip_low: 0.2
+[36m(skyrl_entrypoint pid=2821349)[0m     eps_clip_high: 0.2
+[36m(skyrl_entrypoint pid=2821349)[0m     clip_ratio_c: 3.0
+[36m(skyrl_entrypoint pid=2821349)[0m     tis_imp_ratio_cap: 2.0
+[36m(skyrl_entrypoint pid=2821349)[0m     use_tis: true
+[36m(skyrl_entrypoint pid=2821349)[0m     sapo:
+[36m(skyrl_entrypoint pid=2821349)[0m       tau_pos: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m       tau_neg: 1.05
+[36m(skyrl_entrypoint pid=2821349)[0m     value_clip: 0.2
+[36m(skyrl_entrypoint pid=2821349)[0m     dynamic_sampling:
+[36m(skyrl_entrypoint pid=2821349)[0m       type: null
+[36m(skyrl_entrypoint pid=2821349)[0m       max_sample_batches: 30
+[36m(skyrl_entrypoint pid=2821349)[0m       min_replace_ratio: 0.3
+[36m(skyrl_entrypoint pid=2821349)[0m     clip_cov:
+[36m(skyrl_entrypoint pid=2821349)[0m       clip_ratio: 0.0002
+[36m(skyrl_entrypoint pid=2821349)[0m       clip_cov_lb: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m       clip_cov_ub: 5.0
+[36m(skyrl_entrypoint pid=2821349)[0m     kl_cov:
+[36m(skyrl_entrypoint pid=2821349)[0m       kl_cov_frac: 0.2
+[36m(skyrl_entrypoint pid=2821349)[0m       ppo_kl_coef: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     cispo:
+[36m(skyrl_entrypoint pid=2821349)[0m       cispo_eps_clip_low: 0
+[36m(skyrl_entrypoint pid=2821349)[0m       cispo_eps_clip_high: 5
+[36m(skyrl_entrypoint pid=2821349)[0m     max_seq_len: 3072
+[36m(skyrl_entrypoint pid=2821349)[0m   fully_async:
+[36m(skyrl_entrypoint pid=2821349)[0m     max_staleness_steps: 4
+[36m(skyrl_entrypoint pid=2821349)[0m     num_parallel_generation_workers: 80
+[36m(skyrl_entrypoint pid=2821349)[0m   gradient_checkpointing: true
+[36m(skyrl_entrypoint pid=2821349)[0m   gradient_checkpointing_use_reentrant: false
+[36m(skyrl_entrypoint pid=2821349)[0m   seed: 42
+[36m(skyrl_entrypoint pid=2821349)[0m   resume_mode: latest
+[36m(skyrl_entrypoint pid=2821349)[0m   resume_path: null
+[36m(skyrl_entrypoint pid=2821349)[0m   ckpt_path: ${oc.env:HOME}/ckpts/
+[36m(skyrl_entrypoint pid=2821349)[0m   max_ckpts_to_keep: -1
+[36m(skyrl_entrypoint pid=2821349)[0m   ckpt_interval: 5
+[36m(skyrl_entrypoint pid=2821349)[0m   hf_save_interval: -1
+[36m(skyrl_entrypoint pid=2821349)[0m   export_path: ${oc.env:HOME}/exports/
+[36m(skyrl_entrypoint pid=2821349)[0m   bf16: true
+[36m(skyrl_entrypoint pid=2821349)[0m   epochs: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   update_epochs_per_batch: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   train_batch_size: 16
+[36m(skyrl_entrypoint pid=2821349)[0m   policy_mini_batch_size: 16
+[36m(skyrl_entrypoint pid=2821349)[0m   critic_mini_batch_size: 256
+[36m(skyrl_entrypoint pid=2821349)[0m   micro_train_batch_size_per_gpu: 4
+[36m(skyrl_entrypoint pid=2821349)[0m   micro_forward_batch_size_per_gpu: 4
+[36m(skyrl_entrypoint pid=2821349)[0m   update_ref_every_epoch: false
+[36m(skyrl_entrypoint pid=2821349)[0m   use_sample_packing: true
+[36m(skyrl_entrypoint pid=2821349)[0m   eval_batch_size: 1024
+[36m(skyrl_entrypoint pid=2821349)[0m   eval_before_train: false
+[36m(skyrl_entrypoint pid=2821349)[0m   eval_interval: 20
+[36m(skyrl_entrypoint pid=2821349)[0m   max_prompt_length: 2048
+[36m(skyrl_entrypoint pid=2821349)[0m   flash_attn: true
+[36m(skyrl_entrypoint pid=2821349)[0m   disable_fast_tokenizer: false
+[36m(skyrl_entrypoint pid=2821349)[0m   target_modules: null
+[36m(skyrl_entrypoint pid=2821349)[0m   exclude_modules: null
+[36m(skyrl_entrypoint pid=2821349)[0m   project_name: skyrl
+[36m(skyrl_entrypoint pid=2821349)[0m   run_name: gsm8k_qwen3_8_1.7b__2nodes_20260207_155858
+[36m(skyrl_entrypoint pid=2821349)[0m   logger: wandb
+[36m(skyrl_entrypoint pid=2821349)[0m   dump_data_batch: false
+[36m(skyrl_entrypoint pid=2821349)[0m   dump_eval_results: true
+[36m(skyrl_entrypoint pid=2821349)[0m   rope_scaling: null
+[36m(skyrl_entrypoint pid=2821349)[0m   rope_theta: null
+[36m(skyrl_entrypoint pid=2821349)[0m generator:
+[36m(skyrl_entrypoint pid=2821349)[0m   model_name: ${trainer.policy.model.path}
+[36m(skyrl_entrypoint pid=2821349)[0m   model_dtype: bfloat16
+[36m(skyrl_entrypoint pid=2821349)[0m   run_engines_locally: true
+[36m(skyrl_entrypoint pid=2821349)[0m   num_inference_engines: 8
+[36m(skyrl_entrypoint pid=2821349)[0m   backend: vllm
+[36m(skyrl_entrypoint pid=2821349)[0m   weight_sync_backend: nccl
+[36m(skyrl_entrypoint pid=2821349)[0m   weight_transfer_threshold_cuda_ipc_GB: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m   inference_engine_tensor_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   inference_engine_pipeline_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   inference_engine_expert_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   inference_engine_data_parallel_size: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   n_samples_per_prompt: 8
+[36m(skyrl_entrypoint pid=2821349)[0m   async_engine: true
+[36m(skyrl_entrypoint pid=2821349)[0m   batched: false
+[36m(skyrl_entrypoint pid=2821349)[0m   max_input_length: ${trainer.max_prompt_length}
+[36m(skyrl_entrypoint pid=2821349)[0m   vllm_v1_disable_multiproc: true
+[36m(skyrl_entrypoint pid=2821349)[0m   enable_prefix_caching: true
+[36m(skyrl_entrypoint pid=2821349)[0m   enable_chunked_prefill: true
+[36m(skyrl_entrypoint pid=2821349)[0m   max_num_batched_tokens: 8192
+[36m(skyrl_entrypoint pid=2821349)[0m   enforce_eager: true
+[36m(skyrl_entrypoint pid=2821349)[0m   fully_sharded_loras: false
+[36m(skyrl_entrypoint pid=2821349)[0m   gpu_memory_utilization: 0.8
+[36m(skyrl_entrypoint pid=2821349)[0m   max_num_seqs: 1024
+[36m(skyrl_entrypoint pid=2821349)[0m   remote_inference_engine_urls:
+[36m(skyrl_entrypoint pid=2821349)[0m   - 127.0.0.1:8001
+[36m(skyrl_entrypoint pid=2821349)[0m   enable_http_endpoint: true
+[36m(skyrl_entrypoint pid=2821349)[0m   http_endpoint_host: 127.0.0.1
+[36m(skyrl_entrypoint pid=2821349)[0m   http_endpoint_port: 8000
+[36m(skyrl_entrypoint pid=2821349)[0m   max_turns: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   chat_template:
+[36m(skyrl_entrypoint pid=2821349)[0m     source: name
+[36m(skyrl_entrypoint pid=2821349)[0m     name_or_path: null
+[36m(skyrl_entrypoint pid=2821349)[0m   chat_template_kwargs: {}
+[36m(skyrl_entrypoint pid=2821349)[0m   engine_init_kwargs:
+[36m(skyrl_entrypoint pid=2821349)[0m     custom_chat_template_chat_completion_path: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2
+[36m(skyrl_entrypoint pid=2821349)[0m   override_existing_update_group: disable
+[36m(skyrl_entrypoint pid=2821349)[0m   sampling_params:
+[36m(skyrl_entrypoint pid=2821349)[0m     max_generate_length: 1024
+[36m(skyrl_entrypoint pid=2821349)[0m     repetition_penalty: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     temperature: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     top_p: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     min_p: 0.0
+[36m(skyrl_entrypoint pid=2821349)[0m     top_k: -1
+[36m(skyrl_entrypoint pid=2821349)[0m     logprobs: 0
+[36m(skyrl_entrypoint pid=2821349)[0m     stop: null
+[36m(skyrl_entrypoint pid=2821349)[0m   use_conversation_multi_turn: true
+[36m(skyrl_entrypoint pid=2821349)[0m   append_eos_token_after_stop_str_in_multi_turn: true
+[36m(skyrl_entrypoint pid=2821349)[0m   eval_sampling_params:
+[36m(skyrl_entrypoint pid=2821349)[0m     max_generate_length: ${generator.sampling_params.max_generate_length}
+[36m(skyrl_entrypoint pid=2821349)[0m     repetition_penalty: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     temperature: 0.0
+[36m(skyrl_entrypoint pid=2821349)[0m     top_p: 1.0
+[36m(skyrl_entrypoint pid=2821349)[0m     min_p: 0.0
+[36m(skyrl_entrypoint pid=2821349)[0m     top_k: -1
+[36m(skyrl_entrypoint pid=2821349)[0m     logprobs: 0
+[36m(skyrl_entrypoint pid=2821349)[0m     stop: null
+[36m(skyrl_entrypoint pid=2821349)[0m   eval_n_samples_per_prompt: 1
+[36m(skyrl_entrypoint pid=2821349)[0m   zero_reward_on_non_stop: false
+[36m(skyrl_entrypoint pid=2821349)[0m   apply_overlong_filtering: false
+[36m(skyrl_entrypoint pid=2821349)[0m   rope_scaling: ${trainer.rope_scaling}
+[36m(skyrl_entrypoint pid=2821349)[0m   rope_theta: ${trainer.rope_theta}
+[36m(skyrl_entrypoint pid=2821349)[0m   step_wise_trajectories: false
+[36m(skyrl_entrypoint pid=2821349)[0m environment:
+[36m(skyrl_entrypoint pid=2821349)[0m   env_class: gsm8k
+[36m(skyrl_entrypoint pid=2821349)[0m   skyrl_gym:
+[36m(skyrl_entrypoint pid=2821349)[0m     max_env_workers: 32
+[36m(skyrl_entrypoint pid=2821349)[0m     text2sql:
+[36m(skyrl_entrypoint pid=2821349)[0m       db_path: /home/ray/default/sql_data
+[36m(skyrl_entrypoint pid=2821349)[0m     llm_as_a_judge:
+[36m(skyrl_entrypoint pid=2821349)[0m       model: gpt-4o-mini
+[36m(skyrl_entrypoint pid=2821349)[0m       base_url: null
+[36m(skyrl_entrypoint pid=2821349)[0m     search:
+[36m(skyrl_entrypoint pid=2821349)[0m       log_requests: false
+[36m(skyrl_entrypoint pid=2821349)[0m       search_url: http://127.0.0.1:8000/retrieve
+[36m(skyrl_entrypoint pid=2821349)[0m       topk: 3
+[36m(skyrl_entrypoint pid=2821349)[0m       timeout: 30
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+[36m(skyrl_entrypoint pid=2821349)[0m   warnings.warn(
+[36m(skyrl_entrypoint pid=2821349)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+[36m(skyrl_entrypoint pid=2821349)[0m   warnings.warn(
+[36m(skyrl_entrypoint pid=2821349)[0m wandb: Tracking run with wandb version 0.21.3
+[36m(skyrl_entrypoint pid=2821349)[0m wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+[36m(skyrl_entrypoint pid=2821349)[0m wandb: Run data is saved locally in /p/scratch/synthlaion/dc-agent-shared/users/nezhurina1/experiments/wandb/wandb/offline-run-20260207_160126-zc5c9vaz
+[36m(skyrl_entrypoint pid=2821349)[0m [2026-02-07 16:02:04] INFO inference_engine_client_http_endpoint.py:346: Starting server on 127.0.0.1:8000
+[36m(skyrl_entrypoint pid=2821349)[0m [2026-02-07 16:02:04] INFO inference_engine_client_http_endpoint.py:238: Starting inference HTTP endpoint...
+[36m(skyrl_entrypoint pid=2821349)[0m [2026-02-07 16:02:05] INFO inference_engine_client_http_endpoint.py:225: Server ready after 2 attempts (2 seconds)
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.570 | INFO     | skyrl_train.inference_engines.inference_engine_client:_spin_up_http_endpoint:631 - InferenceEngineClient HTTP endpoint started on 127.0.0.1:8000
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.570 | INFO     | skyrl_train.inference_engines.inference_engine_client:__init__:59 - InferenceEngineClient initialized with 8 engines.
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.589 | INFO     | skyrl_train.utils.trainer_utils:build_dataloader:693 - Total steps: 467
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.589 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:316 - Length of train_dataloader: 7473
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.589 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:317 - Number of steps per epoch: 467
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.589 | INFO     | skyrl_train.fully_async_trainer:_build_train_dataloader_and_compute_training_steps:318 - Total training steps: 467
+[36m(skyrl_entrypoint pid=2821349)[0m 2026-02-07 16:02:05.590 | INFO     | skyrl_train.utils.trainer_utils:build_dataloader:695 - Validation set size: 2
+[36m(pid=3079575, ip=10.14.3.95)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:21.391[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m486[0m - [1m[32mInitializing process group for RayActorGroup[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m [W207 16:02:21.372549200 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:60847 (errno: 97 - Address family not supported by protocol).
+[36m(pid=3079885, ip=10.14.3.95)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.[32m [repeated 7x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(FSDPPolicyWorkerBase pid=3079885, ip=10.14.3.95)[0m [W207 16:02:29.390073171 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:60847 (errno: 97 - Address family not supported by protocol).
+[36m(pid=3455034, ip=10.14.3.75)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.[32m [repeated 6x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3455036, ip=10.14.3.75)[0m [W207 16:02:39.702027502 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:60847 (errno: 97 - Address family not supported by protocol).[32m [repeated 3x across cluster][0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:40.445[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m488[0m - [1m[32mInitialized process group for RayActorGroup[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:40.456[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m490[0m - [1m[32mMesh Ranks: [MeshRank(dp=0, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=1, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=2, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=3, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=4, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=5, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=6, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=7, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1)][0m
+[36m(pid=3080392, ip=10.14.3.95)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:47.805[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m486[0m - [1m[32mInitializing process group for RayActorGroup[0m
+[36m(FSDPPolicyWorkerBase pid=3455034, ip=10.14.3.75)[0m [W207 16:02:39.702028172 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:60847 (errno: 97 - Address family not supported by protocol).[32m [repeated 3x across cluster][0m
+[36m(pid=3080549, ip=10.14.3.95)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.
+[36m(pid=3455700, ip=10.14.3.75)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.
+[36m(FSDPRefWorkerBase pid=3455700, ip=10.14.3.75)[0m [W207 16:02:55.507759852 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:35921 (errno: 97 - Address family not supported by protocol).[32m [repeated 2x across cluster][0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:56.394[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m488[0m - [1m[32mInitialized process group for RayActorGroup[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:02:56.405[0m | [1m[32mINFO    [0m | [36mskyrl_train.workers.worker[0m:[36m_initiate_actors[0m:[36m490[0m - [1m[32mMesh Ranks: [MeshRank(dp=0, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=1, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=2, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=3, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=4, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=5, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=6, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1), MeshRank(dp=7, sp=0, tp=0, pp=0, world_size=8, dp_size=8, pp_size=1)][0m
+[36m(pid=3455699, ip=10.14.3.75)[0m Using blocking ray.get inside async actor. This blocks the event loop. Please use `await` on object ref with asyncio.gather if you want to yield execution to the event loop instead.[32m [repeated 5x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m `torch_dtype` is deprecated! Use `dtype` instead!
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Flash Attention 2 only supports torch.float16 and torch.bfloat16 dtypes, but the current dype in Qwen3ForCausalLM is torch.float32. You should run training or inference using Automatic Mixed-Precision via the `with torch.autocast(device_type='torch_device'):` decorator, or load the model with the `dtype` argument. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="flash_attention_2", dtype=torch.float16)`
+[36m(FSDPPolicyWorkerBase pid=3455036, ip=10.14.3.75)[0m Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+[36m(skyrl_entrypoint pid=2821349)[0m ⚙️  Running in WANDB offline mode
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m INFO 02-07 16:02:18 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/] to model_path [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/]
+[36m(pid=3079575, ip=10.14.3.95)[0m ⚙️  Running in WANDB offline mode
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m INFO 02-07 16:02:21 [arg_utils.py:592] HF_HUB_OFFLINE is True, replace model_id [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/] to model_path [/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/][32m [repeated 7x across cluster][0m
+[36m(pid=3079885, ip=10.14.3.95)[0m ⚙️  Running in WANDB offline mode
+[36m(pid=3079888, ip=10.14.3.95)[0m ⚙️  Running in WANDB offline mode
+[36m(pid=3455036, ip=10.14.3.75)[0m ⚙️  Running in WANDB offline mode[32m [repeated 2x across cluster][0m
+[36m(pid=3080392, ip=10.14.3.95)[0m ⚙️  Running in WANDB offline mode[32m [repeated 4x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [model.py:631] Resolved architecture: Qwen3ForCausalLM
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [model.py:1745] Using max model len 40960
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {'env_vars': {'NCCL_CUMEM_ENABLE': '***', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '***', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': '***', 'VLLM_DISABLE_COMPILE_CACHE': '***', 'VLLM_ENABLE_V1_MULTIPROCESSING': '***', 'VLLM_USE_V1': '***', 'WANDB_API_KEY': '***'}}
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [vllm.py:500] Cudagraph is disabled under eager mode
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m WARNING 02-07 16:02:52 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m WARNING 02-07 16:02:52 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x145d3595f3f0>, ipc:///tmp/78d68197-7d99-48fc-af90-2065b12957d3
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x145d357f6ab0>]
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=1, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={'env_vars': {'NCCL_CUMEM_ENABLE': '0', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '1', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': 'true', 'VLLM_DISABLE_COMPILE_CACHE': '1', 'VLLM_ENABLE_V1_MULTIPROCESSING': '0', 'VLLM_USE_V1': '1', 'WANDB_API_KEY': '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'}}, placement_group=<ray.util.placement_group.PlacementGroup object at 0x145d36ff2510>, distributed_executor_backend='uni', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=1, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)
+[36m(pid=3080549, ip=10.14.3.95)[0m ⚙️  Running in WANDB offline mode
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:02 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', speculative_config=None, tokenizer='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=46, served_model_name=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': None, 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 0, 'local_cache_dir': None}
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [model.py:631] Resolved architecture: Qwen3ForCausalLM[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [model.py:1745] Using max model len 40960[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [arg_utils.py:1443] Using ray runtime env (env vars redacted): {'env_vars': {'NCCL_CUMEM_ENABLE': '***', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '***', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': '***', 'VLLM_DISABLE_COMPILE_CACHE': '***', 'VLLM_ENABLE_V1_MULTIPROCESSING': '***', 'VLLM_USE_V1': '***', 'WANDB_API_KEY': '***'}}[32m [repeated 7x across cluster][0m[36m(FSDPRefWorkerBase pid=3080392, ip=10.14.3.95)[0m Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.40s/it]
+[36m(FSDPRefWorkerBase pid=3455699, ip=10.14.3.75)[0m [W207 16:02:55.763270353 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:35921 (errno: 97 - Address family not supported by protocol).[32m [repeated 6x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3455699, ip=10.14.3.75)[0m `torch_dtype` is deprecated! Use `dtype` instead![32m [repeated 15x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3455034, ip=10.14.3.75)[0m Flash Attention 2 only supports torch.float16 and torch.bfloat16 dtypes, but the current dype in Qwen3Model is torch.float32. You should run training or inference using Automatic Mixed-Precision via the `with torch.autocast(device_type='torch_device'):` decorator, or load the model with the `dtype` argument. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="flash_attention_2", dtype=torch.float16)`[32m [repeated 15x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3080551, ip=10.14.3.95)[0m Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][32m [repeated 15x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3455701, ip=10.14.3.75)[0m Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.73s/it]
+[36m(FSDPRefWorkerBase pid=3080392, ip=10.14.3.95)[0m Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it]
+[36m(FSDPRefWorkerBase pid=3080392, ip=10.14.3.95)[0m The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m   warnings.warn(
+[36m(FSDPRefWorkerBase pid=3080551, ip=10.14.3.95)[0m Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.41s/it][32m [repeated 3x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3455699, ip=10.14.3.75)[0m Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.40s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it][32m [repeated 3x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3080551, ip=10.14.3.95)[0m Loading checkpoint shards: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it][32m [repeated 3x across cluster][0m
+[36m(FSDPRefWorkerBase pid=3455699, ip=10.14.3.75)[0m The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m   warnings.warn([32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m [W207 16:03:12.680567334 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0396i.jureca]:43703 (errno: 97 - Address family not supported by protocol).
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  7.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  8.68s/it]
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[36m(FSDPPolicyWorkerBase pid=3455034, ip=10.14.3.75)[0m Loading checkpoint shards:  50%|█████     | 1/2 [00:15<00:15, 15.36s/it][32m [repeated 8x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3455034, ip=10.14.3.75)[0m The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.[32m [repeated 8x across cluster][0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.975[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mbuild_models[0m:[36m545[0m - [1m[32minit policy/ref/critic models done[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.976[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m328[0m - [1m[32mStarted: 'load_checkpoints'[0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [W207 16:03:12.841998307 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0413i.jureca]:48997 (errno: 97 - Address family not supported by protocol).[32m [repeated 7x across cluster][0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.978[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mload_checkpoints[0m:[36m1278[0m - [1m[32mNo checkpoint found, starting training from scratch[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.978[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m330[0m - [1m[32mResumed training from global_step 0[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.978[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m328[0m - [1m[32mFinished: 'load_checkpoints', time cost: 0.00s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:18.978[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m348[0m - [1m[32mStarted: 'init_weight_sync_state'[0m
+[36m(FSDPPolicyWorkerBase pid=3455034, ip=10.14.3.75)[0m Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  7.62s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  8.78s/it][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s][32m [repeated 7x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m [rank0]:[W207 16:03:24.918195502 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:48523 (errno: 97 - Address family not supported by protocol).
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:11<00:00,  5.63s/it]
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:11<00:00,  5.63s/it]
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=374136, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374728)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m 
+
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=8192.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m INFO 02-07 16:02:52 [vllm.py:500] Cudagraph is disabled under eager mode[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m WARNING 02-07 16:02:53 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m WARNING 02-07 16:02:53 [system_utils.py:103] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: handshake sockets: <zmq.Socket(zmq.ROUTER) at 0x1511c4faf460>, ipc:///tmp/fac4bf9c-4117-4e32-9c17-cd05523df8c1[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: engines to handshake: [<vllm.v1.engine.utils.CoreEngine object at 0x1511c4c66a20>][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/vllm/v1/engine/utils.py: parallel config: ParallelConfig(pipeline_parallel_size=1, tensor_parallel_size=1, data_parallel_size=1, data_parallel_size_local=1, data_parallel_rank=0, data_parallel_rank_local=0, data_parallel_master_ip='127.0.0.1', data_parallel_rpc_port=29550, data_parallel_master_port=0, data_parallel_backend='mp', data_parallel_external_lb=False, data_parallel_hybrid_lb=False, enable_expert_parallel=False, enable_eplb=False, eplb_config=EPLBConfig(window_size=1000, step_interval=3000, num_redundant_experts=0, log_balancedness=False), expert_placement_strategy='linear', all2all_backend='allgather_reducescatter', num_redundant_experts=None, eplb_window_size=None, eplb_step_interval=None, eplb_log_balancedness=None, max_parallel_loading_workers=None, disable_custom_all_reduce=False, enable_dbo=False, dbo_decode_token_threshold=32, dbo_prefill_token_threshold=512, disable_nccl_for_dp_synchronization=False, ray_workers_use_nsight=False, ray_runtime_env={'env_vars': {'NCCL_CUMEM_ENABLE': '0', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '1', 'VLLM_ALLOW_RUNTIME_LORA_UPDATING': 'true', 'VLLM_DISABLE_COMPILE_CACHE': '1', 'VLLM_ENABLE_V1_MULTIPROCESSING': '0', 'VLLM_USE_V1': '1', 'WANDB_API_KEY': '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'}}, placement_group=<ray.util.placement_group.PlacementGroup object at 0x1511c64584a0>, distributed_executor_backend='uni', worker_cls='vllm.v1.worker.gpu_worker.Worker', sd_worker_cls='auto', worker_extension_cls='skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap', master_addr='127.0.0.1', master_port=29501, node_rank=0, nnodes=1, world_size=1, rank=0, _data_parallel_master_port_list=[], decode_context_parallel_size=1, dcp_kv_cache_interleave_size=1, _api_process_count=1, _api_process_rank=0)[32m [repeated 7x across cluster][0m
+[36m(pid=3455699, ip=10.14.3.75)[0m ⚙️  Running in WANDB offline mode[32m [repeated 6x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465467)[0;0m INFO 02-07 16:03:12 [worker_base.py:283] Injected <class 'skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['init_weight_update_communicator', 'load_weights', 'teardown_weight_receiver', 'test_rpc']
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:02 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', speculative_config=None, tokenizer='/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=43, served_model_name=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': None, 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 0, 'local_cache_dir': None}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465467)[0;0m INFO 02-07 16:03:12 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.14.3.70:43703 backend=nccl
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:12 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:13 [gpu_model_runner.py:3259] Starting to load model /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/...
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:03:15 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:03:15 [cuda.py:427] Using FLASH_ATTN backend.
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m INFO 02-07 16:03:26 [default_loader.py:314] Loading weights took 11.35 seconds
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m INFO 02-07 16:03:12 [worker_base.py:283] Injected <class 'skyrl_train.inference_engines.vllm.vllm_engine.WorkerWrap'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['init_weight_update_communicator', 'load_weights', 'teardown_weight_receiver', 'test_rpc'][32m [repeated 7x across cluster][0m[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465467)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=2464809, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465471)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m 
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m 2026-02-07 16:03:30.467 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:_create_engine:371 - Initializing OpenAIServingChat with custom_chat_template read from: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:13<00:00,  6.66s/it][32m [repeated 14x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [rank0]:[W207 16:03:32.048156331 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:48523 (errno: 97 - Address family not supported by protocol).
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m   warnings.warn(  # warn only once
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:32.096[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36minit_weight_sync_state[0m:[36m556[0m - [1m[32mInitialized weight sync state for policy model and inference engines.[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:32.096[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m348[0m - [1m[32mFinished: 'init_weight_sync_state', time cost: 13.12s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:32.097[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m352[0m - [1m[32mStarted: 'sync_weights_to_inference_engines'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:34.693[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m352[0m - [1m[32mFinished: 'sync_weights_to_inference_engines', time cost: 2.60s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   0%|          | 0/467 [00:00<?, ?it/s]
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   0%|          | 0/16 [00:00<?, ?it/s][A[32m2026-02-07 16:03:34.695[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mStarted: 'step'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:03:34.695[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mStarted: 'wait_for_generation_buffer'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:31<07:48, 31.26s/it][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:31<07:48, 31.26s/it, buffer qsize=0][A
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m 2026-02-07 16:03:31.978 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:_create_engine:371 - Initializing OpenAIServingChat with custom_chat_template read from: /p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [rank0]:[W207 16:03:32.047557700 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [jrc0437i.jureca]:48523 (errno: 97 - Address family not supported by protocol).[32m [repeated 7x across cluster][0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:31<03:05, 13.26s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:31<03:05, 13.26s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:33<01:40,  7.74s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:33<01:40,  7.74s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:34<01:02,  5.22s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:34<01:02,  5.22s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:34<00:38,  3.51s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:34<00:38,  3.51s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:35<00:24,  2.41s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:35<00:24,  2.41s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:35<00:16,  1.87s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:35<00:16,  1.87s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:36<00:10,  1.32s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:36<00:10,  1.32s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:37<00:08,  1.19s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:37<00:08,  1.19s/it, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:37<00:05,  1.14it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:37<00:05,  1.14it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:37<00:03,  1.42it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:37<00:03,  1.42it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:37<00:02,  1.89it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:37<00:02,  1.89it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  81%|████████▏ | 13/16 [00:37<00:01,  1.89it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:38<00:01,  1.94it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:38<00:01,  1.94it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:38<00:00,  2.18it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:38<00:00,  2.18it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:39<00:00,  2.53it/s, buffer qsize=0][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:39<00:00,  2.53it/s, buffer qsize=0][AGeneration Buffer Progress: 100%|██████████| 16/16 [00:39<00:00,  2.45s/it, buffer qsize=0]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.826[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mFinished: 'wait_for_generation_buffer', time cost: 39.13s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.827[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mStarted: 'convert_to_training_input'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.850[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mpostprocess_generator_output[0m:[36m713[0m - [1m[32mreward/avg_pass_at_8: 0.1875, reward/avg_raw_reward: 0.0234375, reward/mean_positive_reward: 0.0234375[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.850[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mconvert_generation_group_mini_batch_to_training_input[0m:[36m647[0m - [1m[32mExample generated: <think>
+[36m(skyrl_entrypoint pid=2821349)[0m Okay, let's see. Jesse started with $50. She bought a novel that cost her $7. So first, I need to figure out how much money she has left after paying for the novel. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Original amount: $50. Subtract the cost of the novel, which is $7. So 50 minus 7 is 43. That leaves her with $43.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Then she went to lunch and spent twice as much as the novel cost. The novel cost $7, so twice that would be 7 times 2, which is $14. So she spent another $14 on lunch.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Now, I need to subtract that lunch expense from her remaining money. So $43 minus $14. Let me do that calculation. 43 minus 14 is 29. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, let me check again. 50 - 7 is 43. Then 43 - 14. Let me add 14 to 29 to see if it gets back to 43. 29 +14 is 43, yes. So that's correct. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So Jesse has $29 left after going to the mall. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But wait, the question says "after going to the mall". So the mall trip includes buying the novel and going to lunch. So the total expenses are $7 + $14 = $21. So 50 - 21 is 29. Yep, same answer. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So the final answer should be $29.
+[36m(skyrl_entrypoint pid=2821349)[0m </think>
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ####  
+[36m(skyrl_entrypoint pid=2821349)[0m Jesse starts with $50.  
+[36m(skyrl_entrypoint pid=2821349)[0m - She spends $7 on a novel:  
+[36m(skyrl_entrypoint pid=2821349)[0m   $50 - $7 = **$43**.  
+[36m(skyrl_entrypoint pid=2821349)[0m - She spends twice the novel's cost on lunch:  
+[36m(skyrl_entrypoint pid=2821349)[0m   $7 × 2 = **$14**.  
+[36m(skyrl_entrypoint pid=2821349)[0m - Total spent: $7 + $14 = **$21**.  
+[36m(skyrl_entrypoint pid=2821349)[0m - Remaining money:  
+[36m(skyrl_entrypoint pid=2821349)[0m   $50 - $21 = **$29**.  
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m **Answer:** $\boxed{29}$<|im_end|>[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.944[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m623[0m - [1m[32mNumber of sequences before padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.945[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m625[0m - [1m[32mNumber of sequences after padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.952[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mFinished: 'convert_to_training_input', time cost: 0.13s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.952[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mStarted: 'run_training'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:13.952[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mStarted: 'fwd_logprobs_values_reward'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.550[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mFinished: 'fwd_logprobs_values_reward', time cost: 6.60s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.550[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mStarted: 'compute_advantages_and_returns'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.580[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mcompute_advantages_and_returns[0m:[36m815[0m - [1m[32mavg_final_rewards: 0.0234375, avg_response_length: 638.1484375[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.580[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mFinished: 'compute_advantages_and_returns', time cost: 0.03s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.580[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mStarted: 'train_critic_and_policy'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:20.580[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mStarted: 'policy_train'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:01<?, ?it/s, pg=0.000366, glen=999, policy_lr=1e-6, ent=0.139]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:02<?, ?it/s, pg=-0.00681, glen=999, policy_lr=1e-6, ent=0.132]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:03<?, ?it/s, pg=-0.0454, glen=999, policy_lr=1e-6, ent=0.138] 
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:26.287[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mFinished: 'policy_train', time cost: 5.71s[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:05<?, ?it/s, pg=0.0442, glen=999, policy_lr=1e-6, ent=0.134, grad_norm=0.144]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:05<00:00,  5.67s/it, pg=0.0442, glen=999, policy_lr=1e-6, ent=0.134, grad_norm=0.144]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:05<00:00,  5.67s/it, pg=0.0442, glen=999, policy_lr=1e-6, ent=0.134, grad_norm=0.144]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m /p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m   warnings.warn(  # warn only once
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:26.342[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mFinished: 'train_critic_and_policy', time cost: 5.76s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:26.342[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mFinished: 'run_training', time cost: 12.39s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:26.342[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mStarted: 'sync_weights'[0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m 2026-02-07 16:04:31.349 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 0 requests
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   0%|          | 1/467 [00:58<7:36:20, 58.76s/it][32m2026-02-07 16:04:33.450[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mFinished: 'sync_weights', time cost: 7.11s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:00<00:00, 13357.66it/s, buffer qsize=63][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:00<00:00, 6652.35it/s, buffer qsize=62] [A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:00<00:00, 6319.90it/s, buffer qsize=61][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:00<00:00, 6276.55it/s, buffer qsize=60][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:00<00:00, 6273.26it/s, buffer qsize=59][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:00<00:00, 6282.03it/s, buffer qsize=58][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:00<00:00, 6281.58it/s, buffer qsize=57][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:00<00:00, 6184.01it/s, buffer qsize=56][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:00<00:00, 6175.16it/s, buffer qsize=55][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:00<00:00, 5700.33it/s, buffer qsize=54][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:00<00:00, 5724.95it/s, buffer qsize=53][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:00<00:00, 5767.35it/s, buffer qsize=52][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  81%|████████▏ | 13/16 [00:00<00:00, 5785.86it/s, buffer qsize=51][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:00<00:00, 5799.53it/s, buffer qsize=50][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:00<00:00, 5830.82it/s, buffer qsize=49][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 5854.90it/s, buffer qsize=48][AGeneration Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 5524.73it/s, buffer qsize=48]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.450[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mFinished: 'step', time cost: 58.76s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.450[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m422[0m - [1m[32m{'final_loss': -0.0004801389295607805, 'policy_loss': -0.001920555718243122, 'ppo_clip_ratio': 0.0, 'policy_entropy': 0.13560455664992332, 'policy_kl': 0.0, 'policy_lr': 9.999999974752427e-07, 'raw_grad_norm': 0.14415255188941956, 'policy_update_steps': 1}[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.452[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mStarted: 'step'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.452[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mStarted: 'wait_for_generation_buffer'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.456[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mFinished: 'wait_for_generation_buffer', time cost: 0.00s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.456[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mStarted: 'convert_to_training_input'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.524[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mpostprocess_generator_output[0m:[36m713[0m - [1m[32mreward/avg_pass_at_8: 0.0625, reward/avg_raw_reward: 0.0078125, reward/mean_positive_reward: 0.0078125[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.524[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mconvert_generation_group_mini_batch_to_training_input[0m:[36m647[0m - [1m[32mExample generated: <think>
+[36m(skyrl_entrypoint pid=2821349)[0m Okay, let's try to figure out this problem. So, Mel is three years younger than Katherine. When Katherine is two dozen years old, how old will Mel be? Hmm, let's break this down step by step.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m First, I need to understand what "two dozen" means. A dozen is 12, right? So two dozen would be 2 times 12, which is 24. So Katherine is going to be 24 years old when the problem is asking. But wait, the question is about how old Mel will be at that time. Since Mel is three years younger than Katherine, I should subtract 3 from Katherine's age.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So if Katherine is 24, then Mel would be 24 minus 3. Let me do the math: 24 minus 3 is 21. So Mel would be 21 years old when Katherine is 24. But let me check if I got the relationship right. The problem says Mel is three years younger. So if Katherine is older, Mel is younger by three years. So yes, subtracting 3 from Katherine's age gives Mel's age. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, but maybe I need to consider the timing? Like, is there a different way to interpret the question? For example, maybe the problem is trying to trick me into thinking about the age difference over time? But the question says "when Katherine is two dozen years old," which is a specific point in time. So at that exact moment, Katherine is 24, and Mel is 21. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m I think that's straightforward. Let me just make sure there's no trick here. The problem states Mel is three years younger, so the age difference is fixed. So regardless of when they are, as long as Katherine is 24, Mel is 21. So the answer should be 21. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But wait, maybe I should check if "two dozen" is a typo or something. But no, two dozen is 24. So yeah, that's correct. So the answer is 21. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ####
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m The answer is 21. 
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m **Final Answer**
+[36m(skyrl_entrypoint pid=2821349)[0m \boxed{21}
+[36m(skyrl_entrypoint pid=2821349)[0m </think>
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m To solve the problem, we begin by interpreting the key information:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m - **Mel is three years younger than Katherine.**
+[36m(skyrl_entrypoint pid=2821349)[0m - **When Katherine is two dozen years old**, we are to determine **how old Mel will be**.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ---
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ### Step 1: Understanding "Two Dozen"
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m A "dozen" is 12, so:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m \text{Two dozen} = 2 \times 12 = 24
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Thus, **Katherine will be 24 years old** at the time in question.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ---
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ### Step 2: Using the Age Difference
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m We are told that **Mel is three years younger** than Katherine. This means:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m \text{Mel's age} = \text{Katherine's age} - 3
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Substituting Katherine's age:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m \text{Mel's age} = 24 - 3 = 21
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ---
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m ### Final Answer
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m $$
+[36m(skyrl_entrypoint pid=2821349)[0m \boxed{21}
+[36m(skyrl_entrypoint pid=2821349)[0m $$<|im_end|>[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.619[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m623[0m - [1m[32mNumber of sequences before padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.619[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m625[0m - [1m[32mNumber of sequences after padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.671[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mFinished: 'convert_to_training_input', time cost: 0.22s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.671[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mStarted: 'run_training'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:33.671[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mStarted: 'fwd_logprobs_values_reward'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.864[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mFinished: 'fwd_logprobs_values_reward', time cost: 2.19s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.865[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mStarted: 'compute_advantages_and_returns'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.870[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mcompute_advantages_and_returns[0m:[36m815[0m - [1m[32mavg_final_rewards: 0.0078125, avg_response_length: 889.234375[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.870[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mFinished: 'compute_advantages_and_returns', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.871[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mStarted: 'train_critic_and_policy'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:35.871[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mStarted: 'policy_train'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.163]
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m 2026-02-07 16:04:31.349 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 0 requests[32m [repeated 7x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:01<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.156]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:02<?, ?it/s, pg=-0.0105, glen=1024.0, policy_lr=1e-6, ent=0.159]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:03<?, ?it/s, pg=0.0442, glen=1024.0, policy_lr=1e-6, ent=0.167, grad_norm=0.0768]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.30s/it, pg=0.0442, glen=1024.0, policy_lr=1e-6, ent=0.167, grad_norm=0.0768]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.30s/it, pg=0.0442, glen=1024.0, policy_lr=1e-6, ent=0.167, grad_norm=0.0768]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:39.201[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mFinished: 'policy_train', time cost: 3.33s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:39.271[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mFinished: 'train_critic_and_policy', time cost: 3.40s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:39.271[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mFinished: 'run_training', time cost: 5.60s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:39.271[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mStarted: 'sync_weights'[0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m 2026-02-07 16:04:44.292 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 14 requests
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m 2026-02-07 16:04:44.286 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 14 requests
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   0%|          | 2/467 [01:11<4:06:24, 31.79s/it][32m2026-02-07 16:04:46.372[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mFinished: 'sync_weights', time cost: 7.10s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:00<00:00, 14513.16it/s, buffer qsize=47][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:00<00:00, 8272.79it/s, buffer qsize=46] [A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:00<00:00, 7423.55it/s, buffer qsize=45][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:00<00:00, 6952.85it/s, buffer qsize=44][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:00<00:00, 6760.64it/s, buffer qsize=43][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:00<00:00, 6685.93it/s, buffer qsize=42][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:00<00:00, 6620.10it/s, buffer qsize=41][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:00<00:00, 6579.30it/s, buffer qsize=40][A
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.372[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mFinished: 'step', time cost: 12.92s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:00<00:00, 2646.99it/s, buffer qsize=39][32m2026-02-07 16:04:46.372[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m422[0m - [1m[32m{'final_loss': 0.0021064753967117156, 'policy_loss': 0.008425030624493957, 'ppo_clip_ratio': 0.0, 'policy_entropy': 0.16133525222539902, 'policy_kl': 0.0008709302201168612, 'policy_lr': 9.999999974752427e-07, 'raw_grad_norm': 0.07677812874317169, 'policy_update_steps': 1}[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:00<00:00, 2537.24it/s, buffer qsize=38][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:00<00:00, 2671.84it/s, buffer qsize=37][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:00<00:00, 2805.09it/s, buffer qsize=36][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  81%|████████▏ | 13/16 [00:00<00:00, 2932.45it/s, buffer qsize=35][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:00<00:00, 3046.76it/s, buffer qsize=34][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:00<00:00, 3155.83it/s, buffer qsize=33][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 3261.35it/s, buffer qsize=32][AGeneration Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 3156.88it/s, buffer qsize=32]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.374[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mStarted: 'step'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.374[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mStarted: 'wait_for_generation_buffer'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.379[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mFinished: 'wait_for_generation_buffer', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.380[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mStarted: 'convert_to_training_input'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.419[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mpostprocess_generator_output[0m:[36m713[0m - [1m[32mreward/avg_pass_at_8: 0.0, reward/avg_raw_reward: 0.0, reward/mean_positive_reward: 0.0[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.420[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mconvert_generation_group_mini_batch_to_training_input[0m:[36m647[0m - [1m[32mExample generated: <think>
+[36m(skyrl_entrypoint pid=2821349)[0m Okay, let's try to figure out when Connie's grandmother was born. So, we have some information given:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m 1. The grandmother's older brother was born in 1932.
+[36m(skyrl_entrypoint pid=2821349)[0m 2. The older sister was born in 1936.
+[36m(skyrl_entrypoint pid=2821349)[0m 3. The gap between the grandmother and her sister is twice the gap between the older brother and the older sister.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Hmm, let me break this down step by step.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m First, let's note down the birth years given:
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m - Older brother: 1932
+[36m(skyrl_entrypoint pid=2821349)[0m - Older sister: 1936
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So, the gap between the older brother and the older sister is 1936 - 1932 = 4 years. That's straightforward.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m The problem says the gap between the grandmother and her sister is twice that gap. So, twice of 4 years is 8 years. Therefore, the gap between Connie's grandmother and her sister is 8 years.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Now, we need to find out the birth year of the grandmother. Let's denote the grandmother's birth year as G.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m We know that the sister was born in 1936. Depending on whether the grandmother is older or younger than the sister, the gap could be either way. But since the problem says "the gap between her grandmother and her sister is twice the gap between the older brother and the older sister," and the older brother was born in 1932, which is older than the sister (1936), so the grandmother is likely older than the sister. Wait, but if the grandmother is older than the sister, then the gap between them is G - 1936. But the gap between the brother and sister is 4 years. So, according to the problem, G - 1936 = 2 * 4 = 8. Therefore, G = 1936 + 8 = 1944. So, grandmother was born in 1944?
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, but let me check if that makes sense. Let me verify.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m If the grandmother was born in 1944, then her sister was born in 1936. The gap between them is 1944 - 1936 = 8 years. And the gap between the brother (1932) and sister (1936) is 4 years. So, 8 is twice 4. That matches.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But wait, let me check if there's another possibility. What if the grandmother is younger than the sister? Then the gap would be 1936 - G. But since the gap is twice the brother-sister gap, which is 4, so 1936 - G = 8, so G = 1936 - 8 = 1928. But then the grandmother would be born in 1928, which is younger than the sister born in 1936. But then the older brother was born in 1932. So, if the grandmother is born in 1928, then she's older than the sister (1936)? Wait, no. 1928 is earlier than 1936. So, if the grandmother is born in 1928, she would be younger than the sister. But the problem says "the gap between her grandmother and her sister is twice the gap between the older brother and the older sister." So, if the gap is 8 years, then it's either G - 1936 = 8 or 1936 - G = 8. But depending on who is older.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But the problem says "the gap between her grandmother and her sister". So, the gap is the difference in their birth years. If the grandmother is older, then it's G - 1936. If younger, it's 1936 - G. However, the problem says "the gap between her grandmother and her sister is twice the gap between the older brother and the older sister". So, the gap between grandmother and sister is 8 years, which is twice the 4 years between brother and sister. So, this could be either way. But does the problem specify who is older?
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, the problem mentions "the older brother" and "the older sister". So, the grandmother's older brother is older than the grandmother. Similarly, the older sister is older than Connie, but the grandmother is older than the sister. Wait, the problem says "Connie's grandmother's older brother" and "her older sister". So, Connie's grandmother has an older brother and an older sister. Therefore, the grandmother is older than both her brother and her sister. Therefore, the grandmother is older than the sister. So, the gap between grandmother and sister is 8 years, so G = 1936 + 8[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.548[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m623[0m - [1m[32mNumber of sequences before padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.549[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m625[0m - [1m[32mNumber of sequences after padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.611[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mFinished: 'convert_to_training_input', time cost: 0.23s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.611[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mStarted: 'run_training'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:46.611[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mStarted: 'fwd_logprobs_values_reward'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.795[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mFinished: 'fwd_logprobs_values_reward', time cost: 2.18s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.795[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mStarted: 'compute_advantages_and_returns'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.801[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mcompute_advantages_and_returns[0m:[36m815[0m - [1m[32mavg_final_rewards: 0.0, avg_response_length: 999.015625[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.801[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mFinished: 'compute_advantages_and_returns', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.801[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mStarted: 'train_critic_and_policy'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:48.801[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mStarted: 'policy_train'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.214]
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m 2026-02-07 16:04:44.286 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 15 requests[32m [repeated 6x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:01<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.21] 
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:02<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.195]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:52.143[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mFinished: 'policy_train', time cost: 3.34s[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:03<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.193, grad_norm=0]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.193, grad_norm=0]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.193, grad_norm=0]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:52.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mFinished: 'train_critic_and_policy', time cost: 3.42s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:52.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mFinished: 'run_training', time cost: 5.61s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:52.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mStarted: 'sync_weights'[0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m 2026-02-07 16:04:57.259 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 24 requests
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m 2026-02-07 16:04:57.264 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 16 requests
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   1%|          | 3/467 [01:24<2:59:37, 23.23s/it][32m2026-02-07 16:04:59.403[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mFinished: 'sync_weights', time cost: 7.18s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.404[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mFinished: 'step', time cost: 13.03s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:00<00:00, 14513.16it/s, buffer qsize=47][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:00<00:00, 8355.19it/s, buffer qsize=46] [A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:00<00:00, 7548.24it/s, buffer qsize=45][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:00<00:00, 7212.90it/s, buffer qsize=44][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:00<00:00, 7039.79it/s, buffer qsize=43][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:00<00:00, 6626.07it/s, buffer qsize=42][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:00<00:00, 6531.73it/s, buffer qsize=41][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:00<00:00, 6502.80it/s, buffer qsize=40][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:00<00:00, 6500.56it/s, buffer qsize=39][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:00<00:00, 6496.75it/s, buffer qsize=38][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:00<00:00, 6489.08it/s, buffer qsize=37][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:00<00:00, 2242.24it/s, buffer qsize=36][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  81%|████████▏ | 13/16 [00:00<00:00, 2342.99it/s, buffer qsize=35][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:00<00:00, 2451.89it/s, buffer qsize=34][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:00<00:00, 2550.87it/s, buffer qsize=33][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 2647.61it/s, buffer qsize=32][AGeneration Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 2572.50it/s, buffer qsize=32]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.404[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m422[0m - [1m[32m{'final_loss': 2.3104054847067346e-07, 'policy_loss': 0.0, 'ppo_clip_ratio': 0.0, 'policy_entropy': 0.2029234804213047, 'policy_kl': 0.0009241621592082083, 'policy_lr': 9.999999974752427e-07, 'raw_grad_norm': 0.0, 'policy_update_steps': 1}[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.405[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mStarted: 'step'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.406[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mStarted: 'wait_for_generation_buffer'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.413[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mFinished: 'wait_for_generation_buffer', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.414[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mStarted: 'convert_to_training_input'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.477[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mpostprocess_generator_output[0m:[36m713[0m - [1m[32mreward/avg_pass_at_8: 0.125, reward/avg_raw_reward: 0.015625, reward/mean_positive_reward: 0.015625[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.478[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mconvert_generation_group_mini_batch_to_training_input[0m:[36m647[0m - [1m[32mExample generated: <think>
+[36m(skyrl_entrypoint pid=2821349)[0m Okay, let's see. Lynne bought some books and magazines. I need to figure out how much she spent in total. Let's break it down step by step.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m First, she bought 7 books about cats. Each book costs $7. So, the cost for the books should be 7 multiplied by 7. Let me calculate that: 7 times 7 is 49. So, the books cost $49.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Then, she bought 2 books about the solar system. Wait, hold on, the problem says she bought 7 books about cats and 2 books about the solar system. So, that's 7 plus 2 books total? Or are they separate? Wait, the problem says she bought 7 books about cats and 2 books about the solar system. So, each of those is a separate purchase. So, the total number of books is 7 + 2 = 9 books. But the question is about the cost. Each book is $7, so the cost for the books would be 7 books times $7 each. Wait, but the problem says she bought 7 books and 2 books. Wait, let me check again.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m The original problem says: "Lynne bought 7 books about cats and 2 books about the solar system. She also bought 3 magazines. Each book cost 7$ and each magazine cost $4."
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So, the books are two different types: 7 about cats and 2 about the solar system. But the question is about the cost of all the books. So, the total cost for books is (7 + 2) books times $7 each? Or is each book separate? Wait, the problem says "each book cost 7$". So, if she bought 7 books and 2 books, that's 9 books total. So, 9 books times $7 each. But wait, the problem might be considering that the books about cats and the ones about the solar system are separate, but the cost per book is the same. So, the total cost for books would be (7 + 2) * 7. But maybe the problem is just saying she bought 7 books and 2 books, so total of 9 books. But perhaps the question is just about the total cost for all the books, regardless of the type. So, 7 + 2 = 9 books, each $7, so 9 * 7 = 63. Then, the magazines are 3, each $4, so 3 * 4 = 12. Then total cost is 63 + 12 = 75. But let me check again.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, the problem says she bought 7 books about cats and 2 books about the solar system. So, maybe the 7 and 2 are separate. So, the total books are 7 + 2 = 9. However, each book is $7. So, total cost for books is 9 * 7 = 63. Then, the magazines are 3, each $4, so 3 * 4 = 12. Adding them together, 63 + 12 = 75. So, total spent is $75. But let me check again. Maybe I need to make sure that the problem is not saying that the 7 and 2 are separate, but that there are 7 books and 2 books, so total of 9. But maybe the problem is phrased as "7 books about cats and 2 books about the solar system" meaning that she bought 7 and 2, so total of 9 books. So, same as above.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Alternatively, maybe the problem is that the 7 and 2 are separate, so the cost for the cats books is 7 * 7 and the solar system books is 2 * 7. Then total books cost is 7*7 + 2*7 = (7+2)*7 = 9*7 = 63. Then magazines are 3 * 4 = 12. So total is 63 + 12 = 75. Either way, the total is 75. So, the answer is 75. Wait, but maybe the problem is that the 7 and 2 are separate, but the cost per book is 7, so 7 *7 for the cats, 2 *7 for the solar system, then 3 *4 for the magazines. So total is 7*7 + 2*7 + 3*4. Which is 49 + 14 + 12 = 75. Yes. So the answer is 75. So I think that's correct.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But just to make sure, let me calculate each part again. 7 books at $7 each: 7*7[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.588[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m623[0m - [1m[32mNumber of sequences before padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.588[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m625[0m - [1m[32mNumber of sequences after padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.626[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mFinished: 'convert_to_training_input', time cost: 0.21s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.626[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mStarted: 'run_training'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:04:59.626[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mStarted: 'fwd_logprobs_values_reward'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.813[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mFinished: 'fwd_logprobs_values_reward', time cost: 2.19s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.814[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mStarted: 'compute_advantages_and_returns'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.819[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mcompute_advantages_and_returns[0m:[36m815[0m - [1m[32mavg_final_rewards: 0.015625, avg_response_length: 991.5625[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.819[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mFinished: 'compute_advantages_and_returns', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.819[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mStarted: 'train_critic_and_policy'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:01.820[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mStarted: 'policy_train'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s, pg=-8.3e-5, glen=1024.0, policy_lr=1e-6, ent=0.187]
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m 2026-02-07 16:04:57.262 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 18 requests[32m [repeated 6x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:01<?, ?it/s, pg=-0.000884, glen=1024.0, policy_lr=1e-6, ent=0.186]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:02<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.208]        
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:03<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.217, grad_norm=0.0826]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.217, grad_norm=0.0826]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.217, grad_norm=0.0826]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:05.157[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mFinished: 'policy_train', time cost: 3.34s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:05.221[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mFinished: 'train_critic_and_policy', time cost: 3.40s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:05.222[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mFinished: 'run_training', time cost: 5.60s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:05.222[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mStarted: 'sync_weights'[0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m 2026-02-07 16:05:10.231 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 8 requests
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m 2026-02-07 16:05:10.242 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 14 requests
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   1%|          | 4/467 [01:37<2:27:57, 19.17s/it][32m2026-02-07 16:05:12.364[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mFinished: 'sync_weights', time cost: 7.14s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.364[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mFinished: 'step', time cost: 12.96s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:   6%|▋         | 1/16 [00:00<00:00, 14315.03it/s, buffer qsize=48][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  12%|█▎        | 2/16 [00:00<00:00, 8184.01it/s, buffer qsize=47] [A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  19%|█▉        | 3/16 [00:00<00:00, 7328.43it/s, buffer qsize=46][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  25%|██▌       | 4/16 [00:00<00:00, 7005.10it/s, buffer qsize=45][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  31%|███▏      | 5/16 [00:00<00:00, 4516.80it/s, buffer qsize=44][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  38%|███▊      | 6/16 [00:00<00:00, 4722.43it/s, buffer qsize=43][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  44%|████▍     | 7/16 [00:00<00:00, 4797.41it/s, buffer qsize=42][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  50%|█████     | 8/16 [00:00<00:00, 4897.03it/s, buffer qsize=41][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  56%|█████▋    | 9/16 [00:00<00:00, 5011.78it/s, buffer qsize=40][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  62%|██████▎   | 10/16 [00:00<00:00, 5070.48it/s, buffer qsize=39][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  69%|██████▉   | 11/16 [00:00<00:00, 5152.71it/s, buffer qsize=38][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  75%|███████▌  | 12/16 [00:00<00:00, 5226.00it/s, buffer qsize=37][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  81%|████████▏ | 13/16 [00:00<00:00, 5207.33it/s, buffer qsize=36][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  88%|████████▊ | 14/16 [00:00<00:00, 5252.26it/s, buffer qsize=35][A
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.364[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m422[0m - [1m[32m{'final_loss': -6.0203193008590006e-05, 'policy_loss': -0.00024182628840208054, 'ppo_clip_ratio': 0.0, 'policy_entropy': 0.19954293221235275, 'policy_kl': 0.0010145197011297569, 'policy_lr': 9.999999974752427e-07, 'raw_grad_norm': 0.08258169889450073, 'policy_update_steps': 1}[0m
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.365[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mStarted: 'step'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress:  94%|█████████▍| 15/16 [00:00<00:00, 1603.37it/s, buffer qsize=34][A
+[36m(skyrl_entrypoint pid=2821349)[0m Generation Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 1657.17it/s, buffer qsize=33][AGeneration Buffer Progress: 100%|██████████| 16/16 [00:00<00:00, 1628.07it/s, buffer qsize=33]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.367[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mStarted: 'wait_for_generation_buffer'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.377[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m383[0m - [1m[32mFinished: 'wait_for_generation_buffer', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.377[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mStarted: 'convert_to_training_input'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.442[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mpostprocess_generator_output[0m:[36m713[0m - [1m[32mreward/avg_pass_at_8: 0.0, reward/avg_raw_reward: 0.0, reward/mean_positive_reward: 0.0[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.442[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mconvert_generation_group_mini_batch_to_training_input[0m:[36m647[0m - [1m[32mExample generated: <think>
+[36m(skyrl_entrypoint pid=2821349)[0m Okay, let's see. James runs a TV show with 5 main characters and 4 minor characters. The problem says he pays the minor characters $15,000 each episode. Then he pays the major characters three times as much. I need to find out how much he pays per episode in total.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m First, let me break it down. There are 5 main characters and 4 minor characters. The minor ones are paid $15,000 each. So, for the minor characters, the total payment would be 4 multiplied by 15,000. Let me calculate that. 4 times 15,000. Well, 15,000 times 4... 10,000 times 4 is 40,000, and 5,000 times 4 is 20,000. So adding those together, 40,000 + 20,000 is 60,000. So the minor characters total $60,000 per episode.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Now, the major characters. The problem says he pays them three times as much. Wait, does that mean three times the amount paid to the minor characters? Or three times as much as the minor characters? Let me check. The question says "he pays the major characters three times as much." So, if the minor characters are paid $15,000 each, then the major characters are paid 3 times that amount. So, 3 times $15,000 is $45,000 per major character. Wait, but there are 5 major characters. So, total for major characters would be 5 times $45,000?
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, hold on. Let me make sure. The problem says "He pays the minor characters $15,000 each episode." Then "He pays the major characters three times as much." So, does "three times as much" refer to the amount per person or the total? Let me think. If it's three times as much per person, then each major character gets 3 times $15,000, which is $45,000. Then 5 major characters would be 5 * 45,000. Alternatively, if it's three times as much in total, but the problem says "three times as much" when referring to the major characters. So, I think it's per person. Because otherwise, if it was three times as much in total, the problem would have said something like "three times the amount paid to the minor characters." But since it's "the major characters three times as much," it's likely per person.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m So, proceeding with that. Each major character gets 3 times $15,000. So, $45,000 per major character. Then, total for major characters is 5 * 45,000. Let me compute that. 5 * 45,000 is 225,000. So, total payment for major characters is $225,000.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Then, adding the minor characters' total of $60,000, the total payment per episode would be 225,000 + 60,000 = $285,000.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m Wait, but let me check again. Maybe I misread. The problem says "He pays the minor characters $15,000 each episode." So, each minor character gets $15,000. So, 4 minor characters: 4 * 15,000 = 60,000. Then the major characters: three times as much. So, if the major characters are paid three times as much as the minor characters, then each major character gets 3 * 15,000 = 45,000. Then 5 major characters: 5 * 45,000 = 225,000. Then total per episode is 225,000 + 60,000 = 285,000. So, the answer is $285,000.
+[36m(skyrl_entrypoint pid=2821349)[0m 
+[36m(skyrl_entrypoint pid=2821349)[0m But let me check again. Is the "three times as much" referring to the total amount paid to the major characters? For example, if the total paid to major characters is three times the total paid to minor characters. Then, if minor is 60,000, then major is 180,000. Then total would be 60,000 + 180,000 = 240,000. But that[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.546[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m623[0m - [1m[32mNumber of sequences before padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.546[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mconvert_to_training_input[0m:[36m625[0m - [1m[32mNumber of sequences after padding: 128[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.587[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m403[0m - [1m[32mFinished: 'convert_to_training_input', time cost: 0.21s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.587[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mStarted: 'run_training'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:12.587[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mStarted: 'fwd_logprobs_values_reward'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.807[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m498[0m - [1m[32mFinished: 'fwd_logprobs_values_reward', time cost: 2.22s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.807[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mStarted: 'compute_advantages_and_returns'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.813[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mcompute_advantages_and_returns[0m:[36m815[0m - [1m[32mavg_final_rewards: 0.0, avg_response_length: 1021.7578125[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.813[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m507[0m - [1m[32mFinished: 'compute_advantages_and_returns', time cost: 0.01s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.813[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mStarted: 'train_critic_and_policy'[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:14.814[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mStarted: 'policy_train'[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:00<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.201]
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m 2026-02-07 16:05:10.230 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 15 requests[32m [repeated 6x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:01<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.201]
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:02<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.228]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:18.154[0m | [1m[32mINFO    [0m | [36mskyrl_train.trainer[0m:[36mtrain_critic_and_policy[0m:[36m1083[0m - [1m[32mFinished: 'policy_train', time cost: 3.34s[0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m Policy Train epoch [1/1]:   0%|          | 0/1 [00:03<?, ?it/s, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.239, grad_norm=0]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.239, grad_norm=0]Policy Train epoch [1/1]: 100%|██████████| 1/1 [00:03<00:00,  3.31s/it, pg=0, glen=1024.0, policy_lr=1e-6, ent=0.239, grad_norm=0]
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:18.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36m_run_training[0m:[36m523[0m - [1m[32mFinished: 'train_critic_and_policy', time cost: 3.41s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:18.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m409[0m - [1m[32mFinished: 'run_training', time cost: 5.63s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:18.220[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mStarted: 'sync_weights'[0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m 2026-02-07 16:05:23.241 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 11 requests
+[36m(AsyncVLLMInferenceEngine pid=2464810, ip=10.14.3.70)[0m 2026-02-07 16:05:23.235 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 16 requests
+[36m(skyrl_entrypoint pid=2821349)[0m Training Step Progress:   1%|          | 5/467 [01:50<2:10:26, 16.94s/it][32m2026-02-07 16:05:25.343[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m416[0m - [1m[32mFinished: 'sync_weights', time cost: 7.12s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:25.343[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m380[0m - [1m[32mFinished: 'step', time cost: 12.98s[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:25.343[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m422[0m - [1m[32m{'final_loss': 2.57797971414675e-07, 'policy_loss': 0.0, 'ppo_clip_ratio': 0.0, 'policy_entropy': 0.2170737087726593, 'policy_kl': 0.001031191844958812, 'policy_lr': 9.999999974752427e-07, 'raw_grad_norm': 0.0, 'policy_update_steps': 1}[0m
+[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:25.344[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m438[0m - [1m[32mStarted: 'save_checkpoints'[0m
+
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m INFO 02-07 16:03:12 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.14.3.79:48997 backend=nccl[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0[32m [repeated 47x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m INFO 02-07 16:03:12 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374135, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374736)[0;0m INFO 02-07 16:03:13 [gpu_model_runner.py:3259] Starting to load model /p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/...[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m INFO 02-07 16:03:15 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'][32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m INFO 02-07 16:03:15 [cuda.py:427] Using FLASH_ATTN backend.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:27 [gpu_model_runner.py:3338] Model loading took 3.2152 GiB memory and 13.140978 seconds
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:29 [gpu_worker.py:359] Available KV cache memory: 22.79 GiB
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:29 [kv_cache_utils.py:1229] GPU KV cache size: 213,328 tokens
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:29 [kv_cache_utils.py:1234] Maximum concurrency for 40,960 tokens per request: 5.21x
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:29 [core.py:250] init engine (profile, create kv cache, warmup model) took 2.16 seconds
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m WARNING 02-07 16:03:30 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374732)[0;0m INFO 02-07 16:03:30 [vllm.py:500] Cudagraph is disabled under eager mode
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m WARNING 02-07 16:03:30 [model.py:1568] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m INFO 02-07 16:03:30 [serving_chat.py:131] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+[36m(AsyncVLLMInferenceEngine pid=373831, ip=10.14.3.79)[0m INFO 02-07 16:03:30 [serving_completion.py:73] Using default completion sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:28 [default_loader.py:314] Loading weights took 13.47 seconds[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:03:34 [block_pool.py:390] Successfully reset prefix cache
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:29 [gpu_model_runner.py:3338] Model loading took 3.2152 GiB memory and 15.248108 seconds[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:30 [gpu_worker.py:359] Available KV cache memory: 22.79 GiB[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:30 [kv_cache_utils.py:1229] GPU KV cache size: 213,328 tokens[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:30 [kv_cache_utils.py:1234] Maximum concurrency for 40,960 tokens per request: 5.21x[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:31 [core.py:250] init engine (profile, create kv cache, warmup model) took 1.64 seconds[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m WARNING 02-07 16:03:34 [async_llm.py:288] Processor has been moved under OpenAIServing and will be removed from AsyncLLM in v0.13.
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m WARNING 02-07 16:03:31 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465466)[0;0m INFO 02-07 16:03:31 [vllm.py:500] Cudagraph is disabled under eager mode[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m WARNING 02-07 16:03:31 [model.py:1568] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m INFO 02-07 16:03:31 [serving_chat.py:131] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464808, ip=10.14.3.70)[0m INFO 02-07 16:03:31 [serving_completion.py:73] Using default completion sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:04:31 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 8x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m WARNING 02-07 16:03:34 [async_llm.py:288] Processor has been moved under OpenAIServing and will be removed from AsyncLLM in v0.13.[32m [repeated 7x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:04:44 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 16x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:04:57 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 16x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:05:10 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 16x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=2464577, ip=10.14.3.70)[0m [1;36m(EngineCore_DP0 pid=2465465)[0;0m INFO 02-07 16:05:23 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 16x across cluster][0m
+[36m(FSDPPolicyWorkerBase pid=3079575, ip=10.14.3.95)[0m [rank-0]: Saving model to /p/home/jusers/nezhurina1/jureca/ckpts/global_step_5/policy/model_world_size_8_rank_0.pt[36m(skyrl_entrypoint pid=2821349)[0m [32m2026-02-07 16:05:27.329[0m | [1m[32mINFO    [0m | [36mskyrl_train.fully_async_trainer[0m:[36mtrain[0m:[36m438[0m - [1m[32mFinished: 'save_checkpoints', time cost: 1.99s[0m
+
+Error executing job with overrides: ["data.train_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/train.parquet']", "data.val_data=['/p/scratch/synthlaion/dc-agent-shared/hf_hub/gsm8k/validation.parquet']", 'trainer.fully_async.max_staleness_steps=4', 'trainer.fully_async.num_parallel_generation_workers=80', 'trainer.algorithm.advantage_estimator=grpo', 'trainer.algorithm.use_tis=true', 'trainer.algorithm.tis_imp_ratio_cap=2.0', 'trainer.algorithm.use_kl_loss=true', 'trainer.placement.colocate_all=false', 'trainer.strategy=fsdp2', 'trainer.policy.model.path=/p/scratch/synthlaion/dc-agent-shared/hf_hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/', 'trainer.placement.policy_num_nodes=2', 'trainer.placement.ref_num_nodes=2', 'trainer.placement.policy_num_gpus_per_node=4', 'trainer.placement.ref_num_gpus_per_node=4', 'generator.num_inference_engines=8', 'generator.inference_engine_tensor_parallel_size=1', '+generator.engine_init_kwargs.custom_chat_template_chat_completion_path=/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/terminal_bench/qwen3_thinking_acc.jinja2', 'trainer.epochs=1', 'trainer.eval_batch_size=1024', 'trainer.eval_before_train=false', 'trainer.eval_interval=20', 'trainer.update_epochs_per_batch=1', 'trainer.train_batch_size=16', 'trainer.policy_mini_batch_size=16', 'trainer.micro_forward_batch_size_per_gpu=4', 'trainer.micro_train_batch_size_per_gpu=4', 'trainer.ckpt_interval=5', 'trainer.max_prompt_length=2048', 'generator.sampling_params.max_generate_length=1024', 'trainer.policy.optimizer_config.lr=1.0e-6', 'trainer.policy.optimizer_config.weight_decay=0.01', 'generator.n_samples_per_prompt=8', 'generator.gpu_memory_utilization=0.8', 'generator.eval_n_samples_per_prompt=1', 'trainer.logger=wandb', 'trainer.run_name=gsm8k_qwen3_8_1.7b__2nodes_20260207_155858', 'trainer.resume_mode=latest', 'generator.backend=vllm', 'generator.run_engines_locally=true', 'generator.weight_sync_backend=nccl', 'generator.async_engine=true', 'generator.batched=false', 'generator.enable_http_endpoint=true']
+Traceback (most recent call last):
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 56, in main
+    ray.get(skyrl_entrypoint.remote(cfg))
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/auto_init_hook.py", line 22, in auto_init_wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/client_mode_hook.py", line 104, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py", line 2961, in get
+    values, debugger_breakpoint = worker.get_objects(
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/ray/_private/worker.py", line 1026, in get_objects
+    raise value.as_instanceof_cause()
+ray.exceptions.RayTaskError(RuntimeError): [36mray::skyrl_entrypoint()[39m (pid=2821349, ip=10.14.3.64)
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 47, in skyrl_entrypoint
+    exp.run()
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/examples/fully_async/main_async.py", line 40, in run
+    asyncio.run(trainer.train())
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/fully_async_trainer.py", line 439, in train
+    await asyncio.to_thread(self.save_checkpoints)
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/fully_async_trainer.py", line 661, in save_checkpoints
+    super().save_checkpoints()
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/trainer.py", line 1186, in save_checkpoints
+    ray.get(
+           ^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^
+                                  ^^^^^^^^^^^^^^^^^^^
+ray.exceptions.RayTaskError(RuntimeError): [36mray::FSDPPolicyWorkerBase.save_checkpoint()[39m (pid=3079888, ip=10.14.3.95, actor_id=4be62c47d2fad74a3d73f8f901000000, repr=<skyrl_train.workers.fsdp.fsdp_worker.FSDPPolicyWorkerBase object at 0x149bce6d3470>)
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/torch/serialization.py", line 1268, in _save
+    zip_file.write_record(name, storage, num_bytes)
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/fsspec/implementations/local.py", line 469, in write
+    return self.f.write(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+
+During handling of the above exception, another exception occurred:
+
+[36mray::FSDPPolicyWorkerBase.save_checkpoint()[39m (pid=3079888, ip=10.14.3.95, actor_id=4be62c47d2fad74a3d73f8f901000000, repr=<skyrl_train.workers.fsdp.fsdp_worker.FSDPPolicyWorkerBase object at 0x149bce6d3470>)
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+           ^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/workers/worker.py", line 830, in save_checkpoint
+    self.strategy.save_checkpoint(
+  File "/p/project1/laionize/marianna/dc_agent/SkyRL/skyrl-train/skyrl_train/distributed/fsdp_strategy.py", line 446, in save_checkpoint
+    torch.save(model_state_dict, f)
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/torch/serialization.py", line 966, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/p/project1/ccstdl/envs/marianna/py3.12/lib/python3.12/site-packages/torch/serialization.py", line 818, in __exit__
+    self.file_like.write_end_of_file()
+RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 766041344 vs 766041232
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m 2026-02-07 16:05:23.240 | INFO     | skyrl_train.inference_engines.vllm.vllm_engine:abort_generation:601 - abort_generation() finished, aborted 28 requests[32m [repeated 6x across cluster][0m
+[36m(AsyncVLLMInferenceEngine pid=374134, ip=10.14.3.79)[0m [1;36m(EngineCore_DP0 pid=374727)[0;0m INFO 02-07 16:05:25 [block_pool.py:390] Successfully reset prefix cache[32m [repeated 15x across cluster][0m

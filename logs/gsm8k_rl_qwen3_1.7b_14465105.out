@@ -1,0 +1,76 @@
+Total nodes: 2
+GPUs per node: 4
+Policy nodes: 1
+Ref nodes: 1
+Tensor parallel size: 1
+Total inference engines: 
+/var/spool/parastation/jobs/14465105: line 30: NUM_NODES * NUM_GPUS_PER_NODE / TENSOR_PARALLEL_SIZE  * / 2 : syntax error: operand expected (error token is "/ 2 ")
+WARNING: Proxy not reachable at 10.14.0.53:1080
+Loaded secrets from /p/project1/laionize/marianna/dc_agent/dc-agent/train/hpc/dotenv/secret.env
+Using new Daytona API key
+==============================================
+Starting RL Training - Code Contests (BenSkyRL)
+==============================================
+Model: 
+Dataset: 
+Nodes: 2
+SKYRL_HOME: /p/project1/laionize/marianna/dc_agent/SkyRL
+Run name: gsm8k_qwen3_8_1.7b__2nodes_20260207_191333
+Concurrent trials: 512
+==============================================
+IP Head: 10.14.1.225:6379
+Starting HEAD at jrc0223
+2026-02-07 19:13:35,952 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 19:13:35,952 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 19:13:35,952 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 19:13:36,634	INFO usage_lib.py:478 -- Usage stats collection is enabled. To disable this, add `--disable-usage-stats` to the command that starts the cluster, or run the following command: `ray disable-usage-stats` before starting the cluster. See https://docs.ray.io/en/master/cluster/usage-stats.html for more details.
+2026-02-07 19:13:36,634	INFO scripts.py:914 -- [37mLocal node IP[39m: [1m10.14.1.225[22m
+2026-02-07 19:13:41,660	SUCC scripts.py:950 -- [32m--------------------[39m
+2026-02-07 19:13:41,660	SUCC scripts.py:951 -- [32mRay runtime started.[39m
+2026-02-07 19:13:41,660	SUCC scripts.py:952 -- [32m--------------------[39m
+2026-02-07 19:13:41,660	INFO scripts.py:954 -- [36mNext steps[39m
+2026-02-07 19:13:41,660	INFO scripts.py:957 -- To add another node to this Ray cluster, run
+2026-02-07 19:13:41,660	INFO scripts.py:960 -- [1m  ray start --address='10.14.1.225:6379'[22m
+2026-02-07 19:13:41,660	INFO scripts.py:969 -- To connect to this Ray cluster:
+2026-02-07 19:13:41,660	INFO scripts.py:971 -- [35mimport[39m[26m ray
+2026-02-07 19:13:41,660	INFO scripts.py:972 -- ray[35m.[39m[26minit(_node_ip_address[35m=[39m[26m[33m'10.14.1.225'[39m[26m)
+2026-02-07 19:13:41,660	INFO scripts.py:984 -- To submit a Ray job using the Ray Jobs CLI:
+2026-02-07 19:13:41,660	INFO scripts.py:985 -- [1m  RAY_API_SERVER_ADDRESS='http://127.0.0.1:8265' ray job submit --working-dir . -- python my_script.py[22m
+2026-02-07 19:13:41,660	INFO scripts.py:994 -- See https://docs.ray.io/en/latest/cluster/running-applications/job-submission/index.html 
+2026-02-07 19:13:41,660	INFO scripts.py:998 -- for more information on submitting Ray jobs to the Ray cluster.
+2026-02-07 19:13:41,660	INFO scripts.py:1003 -- To terminate the Ray runtime, run
+2026-02-07 19:13:41,660	INFO scripts.py:1004 -- [1m  ray stop[22m
+2026-02-07 19:13:41,660	INFO scripts.py:1007 -- To view the status of the cluster, use
+2026-02-07 19:13:41,660	INFO scripts.py:1008 --   [1mray status[22m[26m
+2026-02-07 19:13:41,660	INFO scripts.py:1012 -- To monitor and debug Ray, view the dashboard at 
+2026-02-07 19:13:41,660	INFO scripts.py:1013 --   [1m127.0.0.1:8265[22m[26m
+2026-02-07 19:13:41,660	INFO scripts.py:1020 -- [4mIf connection to the dashboard fails, check your firewall settings and network configuration.[24m
+2026-02-07 19:13:41,661	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 19:13:41,661	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 19:13:41,661	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+Starting WORKER 1 at jrc0224
+2026-02-07 19:13:46,390 - INFO - Note: detected 256 virtual cores but NumExpr set to maximum of 64, check "NUMEXPR_MAX_THREADS" environment variable.
+2026-02-07 19:13:46,390 - INFO - Note: NumExpr detected 256 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-02-07 19:13:46,390 - INFO - NumExpr defaulting to 16 threads.
+2026-02-07 19:13:47,038	INFO scripts.py:1095 -- [37mLocal node IP[39m: [1m10.14.1.226[22m
+2026-02-07 19:13:48,509	SUCC scripts.py:1108 -- [32m--------------------[39m
+2026-02-07 19:13:48,509	SUCC scripts.py:1109 -- [32mRay runtime started.[39m
+2026-02-07 19:13:48,509	SUCC scripts.py:1110 -- [32m--------------------[39m
+2026-02-07 19:13:48,509	INFO scripts.py:1112 -- To terminate the Ray runtime, run
+2026-02-07 19:13:48,509	INFO scripts.py:1113 -- [1m  ray stop[22m
+2026-02-07 19:13:48,509	INFO scripts.py:1121 -- [36m[1m--block[22m[39m
+2026-02-07 19:13:48,509	INFO scripts.py:1122 -- This command will now block forever until terminated by a signal.
+2026-02-07 19:13:48,509	INFO scripts.py:1125 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+RAY ADDRESS: 10.14.1.225:6379
+srun: Job step aborted: Waiting up to 6 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 6 seconds for job step to finish.
+srun: error: jrc0224: task 0: Exited with exit code 1
+srun: error: jrc0223: task 0: Exited with exit code 1
+2026-02-07 19:14:09.383 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:557 - `VLLM_USE_V1` is not specified, setting `VLLM_USE_V1` to 1. To override, set `VLLM_USE_V1` explicitly
+2026-02-07 19:14:09.434 | INFO     | skyrl_train.utils.utils:prepare_runtime_environment:585 - Exporting wandb api key to ray runtime env
+2026-02-07 19:14:09,610	INFO worker.py:1832 -- Connecting to existing Ray cluster at address: 10.14.1.225:6379...
+[2026-02-07 19:14:14,620 W 2700183 2700183] rpc_client.h:153: Failed to connect to GCS at address 10.14.1.225:6379 within 5 seconds.
+[2026-02-07 19:14:44,622 W 2700183 2700183] gcs_client.cc:182: Failed to get cluster ID from GCS server: TimedOut: Timed out while waiting for GCS to become available.
+[2026-02-07 19:14:50,636 W 2700183 2700183] rpc_client.h:153: Failed to connect to GCS at address 10.14.1.225:6379 within 5 seconds.
+[2026-02-07 19:15:20,638 W 2700183 2700183] gcs_client.cc:182: Failed to get cluster ID from GCS server: TimedOut: Timed out while waiting for GCS to become available.
+[2026-02-07 19:15:26,641 W 2700183 2700183] rpc_client.h:153: Failed to connect to GCS at address 10.14.1.225:6379 within 5 seconds.

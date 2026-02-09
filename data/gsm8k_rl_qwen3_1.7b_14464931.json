@@ -1,0 +1,18 @@
+{
+  "log_file": "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/logs/gsm8k_rl_qwen3_1.7b_14464931.out",
+  "run_name": "gsm8k_qwen3_8_1.7b__8nodes_20260207_173127",
+  "model_name": "Qwen/Qwen3-1.7B",
+  "wall_time_s": 82.833,
+  "num_nodes": 2,
+  "gpus_per_node": 4,
+  "world_size": 8,
+  "num_engines": 0,
+  "total_steps": 0,
+  "completed_steps": 0,
+  "cancelled": false,
+  "oom_errors": 0,
+  "init_weight_sync_time_s": 0.0,
+  "throughput": {},
+  "steps": [],
+  "vllm_throughput": {}
+}

@@ -1,0 +1,78 @@
+{
+  "log_file": "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/logs/gsm8k_rl_qwen3_1.7b_14464977.out",
+  "run_name": "gsm8k_qwen3_8_1.7b__8nodes_20260207_175530",
+  "model_name": "Qwen/Qwen3-1.7B",
+  "wall_time_s": 670.686,
+  "num_nodes": 8,
+  "gpus_per_node": 4,
+  "world_size": 8,
+  "num_engines": 24,
+  "total_steps": 29,
+  "completed_steps": 3,
+  "cancelled": true,
+  "oom_errors": 0,
+  "init_weight_sync_time_s": 5.39,
+  "throughput": {
+    "avg_step_time_s": 118.21,
+    "batch_size": 256,
+    "n_samples_per_prompt": 8,
+    "samples_per_step": 2048,
+    "samples_per_s": 17.325099399373997,
+    "avg_response_length": 865.6638997395834,
+    "generation_tokens_per_s": 14997.713109438007,
+    "training_tokens_per_s": 32577.72265098616,
+    "per_gpu": {
+      "samples_per_s": 2.1656374249217496,
+      "generation_tokens_per_s": 1874.714138679751,
+      "training_tokens_per_s": 4072.21533137327
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "total_time_s": 159.42,
+      "generation_time_s": 58.58,
+      "policy_train_time_s": 55.23,
+      "fwd_logprobs_time_s": 34.55,
+      "sync_weights_time_s": 8.21,
+      "reward_pass_at_k": 0.1171875,
+      "reward_raw": 0.0185546875,
+      "final_reward": 0.0185546875,
+      "response_length": 674.93408203125,
+      "final_loss": null,
+      "policy_loss": null,
+      "policy_kl": null
+    },
+    {
+      "step": 2,
+      "total_time_s": 98.1,
+      "generation_time_s": 0.09,
+      "policy_train_time_s": 54.37,
+      "fwd_logprobs_time_s": 31.52,
+      "sync_weights_time_s": 8.25,
+      "reward_pass_at_k": 0.0390625,
+      "reward_raw": 0.00537109375,
+      "final_reward": 0.00537109375,
+      "response_length": 934.1884765625,
+      "final_loss": 4.143992464378243e-05,
+      "policy_loss": 0.0026521551772020757,
+      "policy_kl": 0.0
+    },
+    {
+      "step": 3,
+      "total_time_s": 97.11,
+      "generation_time_s": 0.05,
+      "policy_train_time_s": 53.66,
+      "fwd_logprobs_time_s": 31.31,
+      "sync_weights_time_s": 8.15,
+      "reward_pass_at_k": 0.0234375,
+      "reward_raw": 0.0029296875,
+      "final_reward": 0.0029296875,
+      "response_length": 987.869140625,
+      "final_loss": 6.32349524450071e-06,
+      "policy_loss": 0.00040379112761002034,
+      "policy_kl": 0.0009126049289989169
+    }
+  ],
+  "vllm_throughput": {}
+}

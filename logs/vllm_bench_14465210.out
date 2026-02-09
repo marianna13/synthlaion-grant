@@ -1,0 +1,13 @@
+==============================================
+vLLM Throughput Benchmark
+==============================================
+Nodes: 1
+GPUs/node: 4
+Total GPUs: 4
+Model: /p/data1/mmlaion/shared/models/Qwen/Qwen3-32B
+TP: 4, PP: 1
+Batch sizes: 1 4 16 64 128
+Max generate length: 512
+Job ID: 14465210
+==============================================
+mkdir: cannot create directory ‘/var/spool/parastation/jobs/benchmark_results’: Permission denied

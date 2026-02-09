@@ -1,0 +1,93 @@
+{
+  "log_file": "/p/project1/laionize/marianna/dc_agent/synthlaion-grant/logs/gsm8k_rl_qwen3_1.7b_14464978.out",
+  "run_name": "gsm8k_qwen3_8_1.7b__16nodes_20260207_180931",
+  "model_name": "Qwen/Qwen3-1.7B",
+  "wall_time_s": 675.301,
+  "num_nodes": 16,
+  "gpus_per_node": 4,
+  "world_size": 16,
+  "num_engines": 48,
+  "total_steps": 29,
+  "completed_steps": 4,
+  "cancelled": true,
+  "oom_errors": 0,
+  "init_weight_sync_time_s": 5.91,
+  "throughput": {
+    "avg_step_time_s": 74.10000000000001,
+    "batch_size": 256,
+    "n_samples_per_prompt": 8,
+    "samples_per_step": 2048,
+    "samples_per_s": 27.638326585695005,
+    "avg_response_length": 868.025146484375,
+    "generation_tokens_per_s": 23990.7624831309,
+    "training_tokens_per_s": 57577.82995951417,
+    "per_gpu": {
+      "samples_per_s": 1.7273954116059378,
+      "generation_tokens_per_s": 1499.4226551956813,
+      "training_tokens_per_s": 3598.614372469636
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "total_time_s": 109.68,
+      "generation_time_s": 42.11,
+      "policy_train_time_s": 32.96,
+      "fwd_logprobs_time_s": 22.1,
+      "sync_weights_time_s": 10.09,
+      "reward_pass_at_k": 0.1015625,
+      "reward_raw": 0.01416015625,
+      "final_reward": 0.01416015625,
+      "response_length": 626.01708984375,
+      "final_loss": null,
+      "policy_loss": null,
+      "policy_kl": null
+    },
+    {
+      "step": 2,
+      "total_time_s": 61.92,
+      "generation_time_s": 0.06,
+      "policy_train_time_s": 29.78,
+      "fwd_logprobs_time_s": 17.87,
+      "sync_weights_time_s": 10.26,
+      "reward_pass_at_k": 0.0859375,
+      "reward_raw": 0.01318359375,
+      "final_reward": 0.01318359375,
+      "response_length": 887.58984375,
+      "final_loss": -2.0039899936818983e-05,
+      "policy_loss": -0.0006412767979782075,
+      "policy_kl": 0.0
+    },
+    {
+      "step": 3,
+      "total_time_s": 62.49,
+      "generation_time_s": 0.09,
+      "policy_train_time_s": 30.43,
+      "fwd_logprobs_time_s": 17.84,
+      "sync_weights_time_s": 10.13,
+      "reward_pass_at_k": 0.04296875,
+      "reward_raw": 0.00537109375,
+      "final_reward": 0.00537109375,
+      "response_length": 967.59375,
+      "final_loss": 6.092609857938358e-05,
+      "policy_loss": 0.0019487266436044592,
+      "policy_kl": 0.0009082262295123655
+    },
+    {
+      "step": 4,
+      "total_time_s": 62.31,
+      "generation_time_s": 0.08,
+      "policy_train_time_s": 30.33,
+      "fwd_logprobs_time_s": 18.04,
+      "sync_weights_time_s": 10.51,
+      "reward_pass_at_k": 0.02734375,
+      "reward_raw": 0.00439453125,
+      "final_reward": 0.00439453125,
+      "response_length": 990.89990234375,
+      "final_loss": 3.4545925810147704e-05,
+      "policy_loss": 0.0011045319552067667,
+      "policy_kl": 0.0009379007842653664
+    }
+  ],
+  "vllm_throughput": {}
+}
